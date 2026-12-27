@@ -31,7 +31,7 @@
   "redirects": [
     {
       "source": "/login",
-      "destination": "https://apex-dms-livid.vercel.app/login",
+      "destination": "https://app.conqrete.co.in/login",
       "permanent": false
     }
   ]
