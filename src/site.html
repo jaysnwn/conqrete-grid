@@ -120,6 +120,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 @media(max-width:820px){.pin::after{background:linear-gradient(#03060cf2 18%,#03060c80 36%,#0000 50%)}.sx{top:84px;width:auto;right:24px;transform:translateY(24px)}.sx.up{transform:translateY(-24px)}.sx.on{transform:none}.sx h2{font-size:34px}.sx p{font-size:16.5px;margin-top:10px}.sx small{margin-top:10px}
 .way{gap:7px;bottom:18px}.way button{min-height:44px;justify-content:center}.way button::before{margin:0}.way span,.way small{display:none}}
 @media (prefers-reduced-motion:reduce){.story{height:auto}}
+.story.flat,.flat .pin{height:auto;min-height:0}.flat .pin{position:relative;background:none}.flat .pin::before,.flat .pin::after,.flat #world,.flat .tg,.flat .way{display:none}.flat #sxs{max-width:760px;margin:auto;padding:0 24px clamp(80px,10vw,140px)}.flat .sx{position:static;width:auto;transform:none;opacity:1;visibility:visible;padding:30px 0;border-top:1px solid #ffffff2e}.flat .sx h2{font-size:clamp(28px,3.4vw,44px)}
 </style>
 <section class="dark"><p class="said" id="said">One box passes through a factory, a truck, a warehouse, a scooter and a shop. Most of the time it leaves five different notebooks behind. Here it leaves one clean trail.</p>
 <div class="story" id="journey"><div class="pin" id="pin"><canvas id="world" aria-hidden="true"></canvas><div id="sxs"></div><div class="tg" id="tg" aria-hidden="true"></div><div class="way" id="way"></div></div></div></section>
@@ -358,7 +359,7 @@ ways.forEach((w,i)=>w.onclick=()=>{const p=SB[i]+.13;if(calm){sp=p;stepTo(p)}els
 if(!calm)addEventListener('scroll',()=>stepTo(target()),{passive:true});
 const said=$('#said');said.innerHTML=said.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');const saw=[...said.children];
 const sayUp=()=>{if(calm)return;const r=said.getBoundingClientRect(),k=(innerHeight*.82-r.top)/(r.height+innerHeight*.18);saw.forEach((w,i)=>w.style.setProperty('--k',Math.max(.0,Math.min(1,(k*1.12-i/saw.length)*9)).toFixed(2)))};addEventListener('scroll',sayUp,{passive:true});sayUp();
-const storyIO=new IntersectionObserver(e=>{if(e[0].isIntersecting){storyIO.disconnect();import('./three.module.min.js').then(world).catch(e=>console.warn('3D scene unavailable',e))}},{rootMargin:'1400px'});storyIO.observe(story);
+const storyIO=new IntersectionObserver(e=>{if(e[0].isIntersecting){storyIO.disconnect();import('./three.module.min.js').then(world).catch(e=>{console.warn('3D scene unavailable',e);story.classList.add('flat')})}},{rootMargin:'1400px'});storyIO.observe(story);
 function world(T){
  const cv=$('#world'),R=new T.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'});R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.25;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
  const S=new T.Scene(),BG=new T.Color('#050a16');S.background=BG;S.fog=new T.Fog(BG,20,44);const cam=new T.PerspectiveCamera(27,1,.1,120);
