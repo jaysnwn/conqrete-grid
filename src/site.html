@@ -40,7 +40,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .nav .l{padding:10px 13px;font-size:15px;border-radius:10px;opacity:.85}.nav .l:hover{opacity:1;background:#8a94a62b}
 .nav .logo{margin-right:auto}.nav .btn{min-height:40px;padding:0 16px;font-size:15px;border-radius:11px;margin-left:8px}
 .nav.on .b1{background:var(--ink);color:#fff}
-@media(max-width:820px){.nav .l{display:none}.nav .btn{margin-left:auto}}
+.nav .si{padding:0 14px;min-height:44px;display:flex;align-items:center;font-size:15px;font-weight:500;border-radius:10px;white-space:nowrap}.nav .si:hover{background:#8a94a62b}
+@media(max-width:820px){.nav .l{display:none}.nav .btn{margin-left:0}}
+@media(max-width:400px){.nav .btn{display:none}.nav .si{margin-right:-14px}}
 .hero{position:relative;background:#000;color:#fff;text-align:center;padding:clamp(120px,17vh,176px) 20px clamp(70px,9vw,130px);overflow:hidden}
 .sky{position:absolute;inset:0;width:100%;height:100%;display:block}
 .hero>*:not(.sky){position:relative}
@@ -56,7 +58,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 <nav class="nav" id="nav" aria-label="Main">
 <a class="logo" href="#top"><!--MARK--><span><span class="cq">CONQRETE</span> Grid</span></a>
 <a class="l" href="#distributors">Distributors</a><a class="l" href="#manufacturers">Manufacturers</a><a class="l" href="#shops">Shops</a><a class="l" href="#features">All features</a>
-<a class="btn b1" href="#start">Get access</a></nav>
+<a class="si" href="/login">Sign in</a><a class="btn b1" href="#start">Get access</a></nav>
 <main id="top">
 <section class="hero"><canvas class="sky" id="sky" aria-hidden="true"></canvas>
 <h1 aria-label="Every order, from factory to counter"><span class="wd" aria-hidden="true" style="animation-delay:0.15s">Every</span> <span class="wd" aria-hidden="true" style="animation-delay:0.24s">order,</span> <span class="wd" aria-hidden="true" style="animation-delay:0.33s">from</span> <span class="wd" aria-hidden="true" style="animation-delay:0.42s">factory</span> <span class="wd" aria-hidden="true" style="animation-delay:0.51s">to</span> <span class="wd" aria-hidden="true" style="animation-delay:0.60s">counter</span></h1>
@@ -240,7 +242,7 @@ footer{overflow:hidden;background:#000;color:#aeb6c5;padding:0 var(--g) 34px}foo
 <section class="end" id="start"><canvas class="sky" id="sky2" aria-hidden="true"></canvas><h2>Bring your business onto Grid</h2>
 <form id="lead"><label>Your name<input id="f-name" name="name" autocomplete="name" required></label><label>Phone or WhatsApp<input id="f-phone" name="phone" type="tel" autocomplete="tel" required></label><label>What do you run?<select id="f-type" name="type"><option>Distribution business</option><option>Manufacturing or brand</option><option>Retail shop</option></select></label><button class="btn b1">Request access</button><p role="status" id="fs"></p></form></section>
 </main>
-<footer><div><a class="logo" href="#top"><!--MARK--><span><span class="cq">CONQRETE</span> Grid</span></a><a href="#distributors">Distributors</a><a href="#manufacturers">Manufacturers</a><a href="#shops">Shops</a><a href="#features">All features</a><a href="#questions">Questions</a></div></footer>
+<footer><div><a class="logo" href="#top"><!--MARK--><span><span class="cq">CONQRETE</span> Grid</span></a><a href="#distributors">Distributors</a><a href="#manufacturers">Manufacturers</a><a href="#shops">Shops</a><a href="#features">All features</a><a href="#questions">Questions</a><a href="/login">Sign in</a></div></footer>
 
 <script>
 {
