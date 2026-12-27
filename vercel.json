@@ -15,6 +15,15 @@
       ]
     },
     {
+      "source": "/shot/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
       "source": "/(.*)",
       "headers": [
         {
@@ -33,6 +42,12 @@
       "source": "/login",
       "destination": "https://app.conqrete.co.in/login",
       "permanent": false
+    },
+    {
+      "source": "/signup",
+      "destination": "https://app.conqrete.co.in/signup",
+      "permanent": false
     }
-  ]
+  ],
+  "cleanUrls": true
 }

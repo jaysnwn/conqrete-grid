@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<title>Billing, stock and repairs for mobile shops | CONQRETE Grid</title>
+<meta name="description" content="Billing software for shops that sell phones and accessories. Scan, bill, send it on WhatsApp. IMEI, GST, stock, repairs, credit and daily profit in one app. Get started free.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-180.png">
+<link rel="canonical" href="https://grid.conqrete.co.in/shops"><meta property="og:type" content="website"><meta property="og:site_name" content="CONQRETE Grid"><meta property="og:title" content="Your whole shop, one counter"><meta property="og:description" content="Billing, stock, IMEI, repairs and credit for shops that sell phones and accessories."><meta property="og:url" content="https://grid.conqrete.co.in/shops"><meta property="og:image" content="https://grid.conqrete.co.in/og.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#000000">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<!--BASE-->
+<style>
+.hero{padding-bottom:0;background:radial-gradient(1px 1px at 12% 18%,#ffffffb0 50%,transparent),radial-gradient(1px 1px at 28% 46%,#ffffff70 50%,transparent),radial-gradient(1.5px 1.5px at 79% 16%,#ffffffc0 50%,transparent),radial-gradient(1px 1px at 90% 40%,#ffffff80 50%,transparent),radial-gradient(1px 1px at 63% 9%,#ffffff70 50%,transparent),#000}
+.hero h1{max-width:9.5em}
+.planet{--s:max(210vw,1900px);position:absolute!important;left:50%;top:clamp(560px,66vh,680px);width:var(--s);height:var(--s);margin-left:calc(var(--s)/-2);border-radius:50%;background:radial-gradient(circle at 50% 0,#0b1d42 0,#060c1c 14%,#04060c 30%);box-shadow:0 -1px #a9ccff,0 -3px 14px #4c93ffb0,0 -14px 70px #1668e870,inset 0 6px 40px #4c93ff55}
+.planet::after{content:"";position:absolute;left:50%;top:-11rem;width:min(64rem,120vw);height:22rem;transform:translateX(-50%);background:radial-gradient(closest-side,#7fb4ff80,#2f7bf03d 38%,transparent);opacity:.7}
+.till{max-width:1040px;margin:clamp(52px,8vh,84px) auto 0;padding-bottom:clamp(64px,8vw,110px);display:grid;grid-template-columns:1.12fr 1fr;gap:16px;text-align:left;color:var(--ink)}
+.pane{background:#fff;border-radius:22px;padding:22px;box-shadow:0 30px 60px -34px #000}
+.pane h2{font-size:18px;letter-spacing:-.02em;line-height:1.3}.pane .n{color:var(--mut);font-size:15px;margin-top:2px}
+.goods{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.goods button{text-align:left;border:1px solid var(--line);border-radius:14px;padding:13px 14px;min-height:92px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;transition:border-color .15s,background .15s,transform .15s}.goods button:hover{border-color:var(--blue);background:#f7faff}.goods button:active{transform:scale(.97)}
+.goods b{font-weight:500;font-size:16px;line-height:1.3}.goods span{display:flex;justify-content:space-between;font-size:15px;color:var(--mut)}.goods span i{font-style:normal;color:var(--ink);font-weight:600}
+.bill{display:flex;flex-direction:column;min-height:372px}
+.lines{list-style:none;margin:12px 0 0;padding:0;flex:1}.lines li{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);min-height:50px;font-size:16px;animation:in .35s var(--e)}.lines li>span:first-child{flex:1}.lines button{width:44px;height:44px;margin-right:-12px;color:var(--mut);display:grid;place-items:center;border-radius:12px}.lines button:hover{background:var(--bg);color:var(--ink)}
+.empty{display:grid;place-items:center;flex:1;text-align:center;color:var(--mut);font-size:16px;padding:20px}
+.sum{display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid var(--line);padding-top:14px;color:var(--mut);font-size:16px}.sum strong{color:var(--ink);font-size:38px;line-height:1;letter-spacing:-.04em;font-weight:600}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}.ways label{border:1px solid var(--line);border-radius:12px;min-height:48px;display:grid;place-items:center;font-weight:500;font-size:16px;cursor:pointer}.ways label:has(:checked){border-color:var(--blue);background:var(--soft);color:var(--blue)}.ways label:has(:focus-visible){outline:2px solid var(--blue);outline-offset:2px}.ways input{position:absolute;opacity:0;width:1px;height:1px}
+.bill .btn{width:100%;min-height:54px}.btn:disabled{opacity:.4;cursor:default}
+.paper{font-size:14.5px;line-height:1.5;background:#fff;color:#000;width:min(270px,100%);margin:6px auto 16px;padding:18px 16px;box-shadow:0 10px 30px #0d0f1429;animation:feed .7s var(--e);transform-origin:top}.paper p{display:flex;justify-content:space-between;gap:12px}.paper .m{justify-content:center;text-align:center}.paper hr{border:0;border-top:1px dashed #000;margin:7px 0}.paper .big{font-size:20px;font-weight:700}@keyframes feed{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+.sec{background:var(--bg);padding:clamp(72px,9vw,130px) var(--g)}.sec.w{background:#fff}.sec.first{border-radius:36px 36px 0 0;margin-top:-36px;position:relative}
+.hd{max-width:760px;margin-bottom:clamp(36px,4.5vw,60px)}.hd p{color:var(--mut);font-size:19px;margin-top:18px}
+.asks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(40px,6vw,88px)}
+.asks div{border-top:1px solid #d5dae3;padding:26px 0 34px}.asks h3{font-size:clamp(22px,2.1vw,27px);letter-spacing:-.03em}.asks p{color:var(--mut);margin-top:9px;max-width:32em}
+.see{display:grid;grid-template-columns:minmax(0,1fr) 270px 270px;gap:20px;align-items:end}.see figure{margin:0}.see img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 24px 60px -28px #0d0f1459}.see figcaption{margin-top:16px;font-size:16px;color:var(--mut)}.see b{display:block;color:var(--ink);font-weight:600;font-size:18px;letter-spacing:-.02em}
+.way{list-style:none;counter-reset:w;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}.way li{counter-increment:w}.way li::before{content:counter(w);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;font-weight:600;font-size:16px;margin-bottom:18px}.way p{color:var(--mut);font-size:16px;margin-top:7px}
+.all{columns:3;column-gap:48px;margin:0;padding:0;list-style:none}.all li{break-inside:avoid;border-top:1px solid var(--line);padding:14px 0;font-size:16.5px}.all b{display:block;font-weight:500}.all span{color:var(--mut);font-size:15.5px}
+.end p{color:#c3cad8;margin:22px auto 32px;max-width:32em;font-size:19px}.end{padding-bottom:clamp(220px,26vw,360px)}.end .planet{top:auto;bottom:calc(clamp(7rem,21vw,15rem) - var(--s))}
+@media(max-width:980px){.see{grid-template-columns:1fr 1fr}.see figure:first-child{grid-column:1/-1}.way{grid-template-columns:repeat(2,minmax(0,1fr))}.all{columns:2}}
+@media(max-width:760px){.till{grid-template-columns:minmax(0,1fr)}.asks,.way{grid-template-columns:minmax(0,1fr)}.all{columns:1}.pane{padding:18px}.see{gap:14px}.bill{min-height:330px}}
+</style>
+</head>
+<body>
+<!--SPRITE-->
+<nav class="nav" id="nav" aria-label="Main">
+<a class="logo" href="/"><!--MARK--><span><span class="cq">CONQRETE</span> Grid</span></a>
+<a class="l" href="#why">Why</a><a class="l" href="#see">Screens</a><a class="l" href="#start">How to start</a><a class="l" href="#questions">Questions</a>
+<a class="si" href="/login">Sign in</a><a class="btn b1" href="/signup">Get started free</a></nav>
+<main id="top">
+<section class="hero"><div class="planet" aria-hidden="true"></div>
+<h1 class="in">Your whole shop, one counter</h1>
+<p class="sub in">Billing, stock, IMEI, repairs and credit, for shops that sell phones and accessories. Learn it in one evening.</p>
+<div class="cta in"><a class="btn b1" href="/signup">Get started free</a><a class="btn b2" href="#see">See the screens</a></div>
+<div class="till in" id="till">
+<div class="pane"><h2>Try it here: tap what the customer buys</h2><p class="n">In your shop you scan the box instead.</p><div class="goods" id="goods"></div></div>
+<div class="pane bill" id="bill" aria-live="polite"></div>
+</div></section>
+
+<section class="sec first" id="why"><div class="hd"><h2>Questions a notebook can’t answer</h2></div>
+<div class="asks">
+<div><h3>“This phone is from your shop. Prove it.”</h3><p>Type the IMEI. The bill comes up with the customer, the date and the price.</p></div>
+<div><h3>“Who sold it that cheap?”</h3><p>Every product has a lowest price. A salesman can’t go under it, and each bill carries his name.</p></div>
+<div><h3>“How much does he still owe me?”</h3><p>Credit goes on the customer’s account. You see who owes, how much and since when, and part payments come off the oldest bill.</p></div>
+<div><h3>“What do I have to order?”</h3><p>Stock goes down with every bill. What runs low is one list, before the last piece is gone.</p></div>
+<div><h3>“Is his phone ready?”</h3><p>Each repair has a job card with the problem, the estimate, the advance and the promised day. It ends as a normal bill.</p></div>
+<div><h3>“Did I earn anything today?”</h3><p>Sales and profit by day, week, month and year. Only your login sees it, and profit stays hidden until you tap.</p></div>
+</div></section>
+
+<section class="sec w" id="see"><div class="hd"><h2>Big buttons, few words</h2><p>These are the real screens, with sample data. They work on the shop’s PC, a tablet or your phone.</p></div>
+<div class="see">
+<figure><img src="shot/bill.webp" width="1600" height="950" loading="lazy" alt="New bill: three scanned products with pieces and prices, and a total of ₹1,397"><figcaption><b>New bill</b>Scan, change a price, confirm.</figcaption></figure>
+<figure><img src="shot/pay.webp" width="640" height="1313" loading="lazy" alt="Check the bill: cash, UPI, card, split or credit"><figcaption><b>Payment</b>Cash, UPI, card, split or credit.</figcaption></figure>
+<figure><img src="shot/report.webp" width="640" height="1313" loading="lazy" alt="A week’s report with sales, profit and sales by salesman"><figcaption><b>Reports</b>The week, and who sold what.</figcaption></figure>
+</div></section>
+
+<section class="sec" id="start"><div class="hd"><h2>From sign-up to your first bill</h2><p>Nobody has to visit you, and there is nothing to install.</p></div>
+<ol class="way">
+<li><h3>Sign up</h3><p>Your name, email and mobile number.</p></li>
+<li><h3>Practise in a demo shop</h3><p>A guided tour on the real screens. Make bills and mistakes; your own shop is not touched.</p></li>
+<li><h3>Set up your shop</h3><p>Address and GST. Then add products by scanning, by hand or from an Excel list.</p></li>
+<li><h3>Start selling</h3><p>The next customer gets a printed bill, or one on WhatsApp.</p></li>
+</ol></section>
+
+<section class="sec w" id="all"><div class="hd"><h2>What’s inside</h2></div>
+<ul class="all">
+<li><b>GST and non-GST bills</b><span>Tax invoice, bill of supply for the composition scheme, or a plain bill</span></li>
+<li><b>Roll printers</b><span>58 and 80 mm, by USB, Bluetooth or the print window</span></li>
+<li><b>Bills on WhatsApp</b><span>The customer opens his bill from a link</span></li>
+<li><b>UPI QR with the amount</b><span>From your own UPI ID, straight to your bank</span></li>
+<li><b>Any scanner, or the camera</b><span>Bar codes, QR codes and IMEI</span></li>
+<li><b>Bar code stickers</b><span>For products that have no code on the box</span></li>
+<li><b>Two-SIM phones</b><span>Both IMEI numbers on one phone</span></li>
+<li><b>Returns and exchanges</b><span>Against the old bill, with stock put back</span></li>
+<li><b>Bills on hold</b><span>Serve the next customer, finish the first one later</span></li>
+<li><b>Purchase bills</b><span>Stock, purchase price and what you owe the supplier, in one save</span></li>
+<li><b>Closing the day</b><span>Count the drawer and see at once if it fits</span></li>
+<li><b>Audit log</b><span>Who sold, changed or returned what. Nobody can edit it</span></li>
+</ul></section>
+
+<section class="sec" id="questions"><div class="faq"><h2>Good questions</h2><div>
+<details open><summary>What does it cost?{{plus}}</summary><p>Signing up and starting is free. Paid plans come later, and you’ll see the price before you decide anything.</p></details>
+<details><summary>Do I need a computer?{{plus}}</summary><p>No. It runs in the browser of a phone, a tablet or a PC. For a busy counter, a PC with a scanner is quicker.</p></details>
+<details><summary>Can I bring my product list?{{plus}}</summary><p>Yes. Excel and CSV files work, also lists saved from other software. You check every row before it is saved.</p></details>
+<details><summary>Can my salesmen see my profit?{{plus}}</summary><p>No. The shop’s login makes bills and adds stock. Purchase prices, profit, reports and settings open only with the owner’s login.</p></details>
+<details><summary>Does it connect to my card machine?{{plus}}</summary><p>Not yet. You type the amount on the machine and choose Card on the bill. For UPI you check the payment in your UPI app.</p></details>
+<details><summary>Does it work without internet?{{plus}}</summary><p>No. It needs a connection to save bills.</p></details>
+</div></div></section>
+
+<section class="end"><div class="planet" aria-hidden="true"></div><h2>Open your shop tonight</h2><p>Practise in the demo shop, then make your first real bill.</p><a class="btn b1" href="/signup">Get started free</a></section>
+</main>
+<footer><div><a class="logo" href="/"><!--MARK--><span><span class="cq">CONQRETE</span> Grid</span></a><a href="/#distributors">Distributors</a><a href="/#manufacturers">Manufacturers</a><a href="/shops">Shops</a><a href="/login">Sign in</a></div></footer>
+<script>
+{
+const $=(s)=>document.querySelector(s),rs=(n)=>'₹'+n.toLocaleString('en-IN');
+const nav=$('#nav'),hero=$('.hero');const bar=()=>nav.classList.toggle('on',scrollY>hero.offsetHeight-90);addEventListener('scroll',bar,{passive:true});addEventListener('resize',bar);
+const dk=()=>nav.classList.toggle('dk',scrollY>20);addEventListener('scroll',dk,{passive:true});bar();dk();
+// the counter to try: nothing is sent anywhere
+const G=[['Type-C cable 1 m',299,40],['Fast charger 25W',899,18],['Clear back cover',199,35],['Earbuds Air',1299,14]];
+let cart=[],way='Cash',no=1,done=null;
+function goods(){$('#goods').innerHTML=G.map((g,i)=>{const q=cart.find((c)=>c.i===i)?.q??0;return `<button type="button" data-i="${i}" aria-label="Add ${g[0]}, ${rs(g[1])}"><b>${g[0]}</b><span class="tn"><i>${rs(g[1])}</i>${g[2]-q} left</span></button>`}).join('')}
+const total=()=>cart.reduce((n,c)=>n+c.q*G[c.i][1],0);
+function bill(){
+  const b=$('#bill');
+  if(done){b.innerHTML=`<h2>Bill confirmed</h2><div class="paper tn"><p class="m big">Your Shop</p><p class="m">Main Road, Your Town</p><hr><p><b>Bill no</b><b>${done.no}</b></p><hr>${done.c.map((c)=>`<p><span>${c.q} × ${G[c.i][0]}</span><span>${rs(c.q*G[c.i][1])}</span></p>`).join('')}<hr><p class="big"><span>Total</span><span>${rs(done.t)}</span></p><p><span>${done.w}</span><span>${rs(done.t)}</span></p><hr><p class="m">Sample bill</p></div><button class="btn b3" type="button" data-next>Next customer</button>`;return}
+  if(!cart.length){b.innerHTML='<h2>New bill</h2><p class="empty">Tap a product to put it on the bill.</p><button class="btn b3" type="button" disabled>Confirm bill</button>';return}
+  b.innerHTML=`<h2>New bill</h2><ul class="lines">${cart.map((c)=>`<li><span>${c.q>1?c.q+' × ':''}${G[c.i][0]}</span><span class="tn">${rs(c.q*G[c.i][1])}</span><button type="button" data-less="${c.i}" aria-label="One ${G[c.i][0]} less"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button></li>`).join('')}</ul><div class="sum"><span>To pay</span><strong class="tn">${rs(total())}</strong></div><div class="ways" role="radiogroup" aria-label="How is it paid?">${['Cash','UPI','Card'].map((w)=>`<label><input type="radio" name="way" value="${w}"${w===way?' checked':''}>${w}</label>`).join('')}</div><button class="btn b3" type="button" data-ok>Confirm bill</button>`}
+$('#goods').onclick=(e)=>{const k=e.target.closest('button');if(!k)return;if(done){done=null}const i=+k.dataset.i,c=cart.find((c)=>c.i===i);if(c){if(c.q<G[i][2])c.q++}else cart.push({i,q:1});goods();bill();$(`#goods [data-i="${i}"]`).focus({preventScroll:true})};
+$('#bill').onclick=(e)=>{const k=e.target.closest('button');if(!k)return;
+  if(k.dataset.less!==undefined){const i=+k.dataset.less,c=cart.find((c)=>c.i===i);if(--c.q<1)cart=cart.filter((x)=>x!==c)}
+  else if('ok' in k.dataset){done={no:no++,c:cart,t:total(),w:way};for(const c of cart)G[c.i][2]-=c.q;cart=[]}
+  else if('next' in k.dataset)done=null;
+  goods();bill();($('#bill [data-next],#bill [data-ok]')??$('#goods button')).focus({preventScroll:true})};
+$('#bill').onchange=(e)=>{if(e.target.name==='way')way=e.target.value};
+goods();bill();
+}
+</script>
+</body>
+</html>
