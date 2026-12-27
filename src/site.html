@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<title>CONQRETE Grid</title>
+<meta name="claude:search" content="Marketing website for CONQRETE Grid, software for distributors, manufacturers and retail shops in India. A black hero with a glowing planet horizon and a live product window, then a scroll-driven 3D scene that follows one box from factory to shop, light sections of detailed product cards, a unit cost calculator, a shop counter demo, questions and an access form. Also called a SaaS landing page, ERP website or POS website.">
+<meta name="description" content="CONQRETE Grid is one system for distributors, manufacturers and shops: billing, stock, field sales, GST, costing and counter billing.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-180.png">
+<!--META-->
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Geist;src:url(fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Geist;src:url(fonts/geist-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+100-2BA,U+20A0-20AB,U+20AD-20C0}
+:root{color-scheme:light;--ink:#0d0f14;--mut:#5d6370;--line:#e4e7ec;--bg:#f4f5f8;--blue:#1668e8;--soft:#eaf2ff;--green:#0b7a48;--gsoft:#e4f6ec;--amb:#8a5a00;--asoft:#fff3d6;--g:max(24px,calc((100vw - 1200px)/2));--e:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#000;color:var(--ink);font:17px/1.5 Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:600;letter-spacing:-.045em;line-height:1.02;text-wrap:balance}h2{font-size:clamp(36px,5vw,66px)}
+h3{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.25}p{text-wrap:pretty}a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.i{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;font-weight:500;font-size:16px;transition:background .2s,transform .2s,box-shadow .2s}
+.btn:active{transform:scale(.97)}
+.b1{background:#fff;color:#000}.b1:hover{background:#dfe9fb}.b2{color:#fff;background:#ffffff1c;box-shadow:inset 0 0 0 1px #ffffff2e}.b2:hover{background:#ffffff30}
+.b3{background:var(--blue);color:#fff}.b3:hover{background:#0f55c4}
+:focus-visible{outline:2px solid #4c93ff;outline-offset:3px}
+.tn{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<!--SPRITE-->
+<style>
+.nav{position:fixed;z-index:50;inset:0 0 auto;height:64px;padding:0 var(--g);display:flex;align-items:center;gap:6px;color:#fff;transition:background .3s,color .3s,box-shadow .3s}
+.nav.on{background:#ffffffd9;-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);color:var(--ink);box-shadow:0 1px #0d0f1414}
+.nav.dk:not(.on){background:#05070cc7;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:20px;letter-spacing:-.03em;min-height:44px}
+.cq{font-weight:500;opacity:.72}.logo .mk{width:27px;height:27px;overflow:visible}.nav.on .bx{fill:var(--blue)}.bx{transform-box:fill-box;transform-origin:center}.mk.in0 .bx{animation:ride 1.25s cubic-bezier(.3,.9,.3,1) .35s both}@keyframes ride{0%{transform:translate(64px,-70px) scale(.4)}45%{transform:translate(0,-26px)}72%{transform:translate(0,4px) scale(1.04,.95)}100%{transform:none}}.logo:hover .mk .bx{animation:hopb .55s var(--e)}@keyframes hopb{40%{transform:translateY(-16px) rotate(-6deg)}75%{transform:translateY(2px) scale(1.05,.94)}}
+.nav .l{padding:10px 13px;font-size:15px;border-radius:10px;opacity:.85}.nav .l:hover{opacity:1;background:#8a94a62b}
+.nav .logo{margin-right:auto}.nav .btn{min-height:40px;padding:0 16px;font-size:15px;border-radius:11px;margin-left:8px}
+.nav.on .b1{background:var(--ink);color:#fff}
+@media(max-width:820px){.nav .l{display:none}.nav .btn{margin-left:auto}}
+.hero{position:relative;background:#000;color:#fff;text-align:center;padding:clamp(120px,17vh,176px) 20px clamp(70px,9vw,130px);overflow:hidden}
+.sky{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero>*:not(.sky){position:relative}
+.hero h1{font-size:clamp(46px,7.3vw,100px);max-width:11em;margin:auto}
+.hero .sub{font-size:clamp(17px,1.55vw,21px);color:#c3cad8;max-width:35em;margin:24px auto 30px}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.in{animation:in 1.1s var(--e) both}.hero>.in{animation-delay:.75s}.wd{display:inline-block;animation:in 1.2s var(--e) both}@keyframes in{from{opacity:0;transform:translateY(22px);filter:blur(10px)}}
+.tabs{display:inline-flex;gap:4px;padding:5px;margin:clamp(56px,10vh,104px) auto 18px;border-radius:16px;background:#0c1220cc;box-shadow:inset 0 0 0 1px #ffffff24;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.tabs button{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:12px;font-size:15px;font-weight:500;color:#c3cad8;transition:.25s}
+.tabs,.ft{position:relative}.tabs button,.ft button{position:relative;z-index:1}.pill{position:absolute;z-index:0;top:0;left:0;border-radius:12px;background:#fff;transition:transform .55s var(--e),width .55s var(--e);box-shadow:0 2px 10px #0003}.tabs [aria-selected=true]{color:#000}
+@media(max-width:480px){.tabs button{padding:0 12px;font-size:14px}.tabs .i{display:none}}
+</style>
+<nav class="nav" id="nav" aria-label="Main">
+<a class="logo" href="#top"><!--MARK--><span><span class="cq">CONQRETE</span> Grid</span></a>
+<a class="l" href="#distributors">Distributors</a><a class="l" href="#manufacturers">Manufacturers</a><a class="l" href="#shops">Shops</a><a class="l" href="#features">All features</a>
+<a class="btn b1" href="#start">Get access</a></nav>
+<main id="top">
+<section class="hero"><canvas class="sky" id="sky" aria-hidden="true"></canvas>
+<h1 aria-label="Every order, from factory to counter"><span class="wd" aria-hidden="true" style="animation-delay:0.15s">Every</span> <span class="wd" aria-hidden="true" style="animation-delay:0.24s">order,</span> <span class="wd" aria-hidden="true" style="animation-delay:0.33s">from</span> <span class="wd" aria-hidden="true" style="animation-delay:0.42s">factory</span> <span class="wd" aria-hidden="true" style="animation-delay:0.51s">to</span> <span class="wd" aria-hidden="true" style="animation-delay:0.60s">counter</span></h1>
+<div class="in"><p class="sub">One system for distributors, manufacturers and shops. Billing, stock, field sales and GST stay in step, on the phone and in the office.</p>
+<div class="cta"><a class="btn b1" href="#start">Get access</a><a class="btn b2" href="#distributors">See what it does</a></div></div>
+<div class="tabs" role="tablist" aria-label="Choose a product">
+<button role="tab" aria-selected="true" aria-controls="app" data-a="0">{{truck}}Distributor</button><button role="tab" aria-selected="false" aria-controls="app" data-a="1">{{factory}}Manufacturer</button><button role="tab" aria-selected="false" aria-controls="app" data-a="2">{{store}}Shop</button></div>
+<style>
+.app{position:relative}.stage{perspective:1800px;max-width:1200px;margin:auto}
+.main .li{padding:12px 0}.app{background:var(--bg);color:var(--ink);text-align:left;border-radius:20px;overflow:hidden;display:grid;grid-template-columns:212px minmax(0,1fr);height:690px;font-size:14px;line-height:1.4;box-shadow:0 0 0 1px #ffffff3d,0 -20px 90px #3d8bff55,0 60px 120px #000;transform-origin:50% 0;will-change:transform}
+.sb{background:#fcfdfe;border-right:1px solid var(--line);padding:18px 12px;display:flex;flex-direction:column;gap:2px}
+.sb .co{display:flex;gap:10px;align-items:center;padding:0 8px 16px;font-weight:600}.sb .co i{width:30px;height:30px;border-radius:9px;background:var(--ink);color:#fff;display:grid;place-items:center;font-style:normal;font-size:13px}
+.sb .co small{display:block;font-weight:400;color:var(--mut);font-size:12.5px}
+.sb span.n{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;color:#454b57}.sb .n.on{background:var(--soft);color:#0f55c4;font-weight:500}.sb .n b{margin-left:auto;font-weight:500;font-size:12.5px;background:#eceff4;border-radius:7px;padding:1px 7px}
+.sb .me{margin-top:auto;display:flex;gap:10px;align-items:center;padding:8px}.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:600;flex:none;background:var(--soft);color:#0f55c4}
+.main{padding:22px 24px;overflow:hidden;animation:sw .55s var(--e)}@keyframes sw{from{opacity:0;transform:translateY(10px)}}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}.top h3{font-size:24px;letter-spacing:-.03em;margin-right:auto}
+.seg{display:flex;background:#e8ebf0;border-radius:11px;padding:3px}.seg button{min-height:34px;padding:0 13px;border-radius:9px;font-weight:500;font-size:13.5px;color:#4b5160}.seg [aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px #0d0f1426}
+.g{display:grid;gap:14px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.gw{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}
+.pn{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.pn h4,.lab{margin:0;font-size:14px;font-weight:500;color:var(--mut)}
+.fig{font-size:32px;font-weight:600;letter-spacing:-.045em;line-height:1.15;margin-top:4px}
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:500;border-radius:8px;padding:3px 8px;background:#eceff4;color:#454b57;white-space:nowrap}.chip.gr{background:var(--gsoft);color:var(--green)}.chip.bl{background:var(--soft);color:#0f55c4}.chip.am{background:var(--asoft);color:var(--amb)}.chip.vi{background:#efeaff;color:#5a37c0}
+.sp{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.line{width:100%;height:84px;display:block;margin-top:10px;overflow:visible}.line .p{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;animation:dr 1.4s var(--e)}@keyframes dr{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.bars{display:flex;align-items:flex-end;gap:7px;height:236px;margin-top:16px}.bars i{flex:1;display:block;border-radius:6px 6px 3px 3px;background:#cfe0fb;transform-origin:0 100%;animation:gr .8s var(--e) both;transition:height .6s var(--e)}.bars i:last-child{background:var(--blue)}@keyframes gr{from{transform:scaleY(.05)}}
+.li{display:flex;align-items:center;gap:11px;padding:10px 0;border-top:1px solid var(--line)}.li:first-of-type{border:0}.li>div{flex:1}.li small,.sm{display:block;color:var(--mut);font-size:13px}.li b{font-weight:600}
+.ring{width:36px;height:36px;transform:rotate(-90deg);flex:none}.ring circle{fill:none;stroke-width:4;stroke:#e6eaf0}.ring .v{stroke:var(--blue);stroke-linecap:round}
+.tb{width:100%;border-collapse:collapse}.tb td{padding:11px 0;border-top:1px solid var(--line)}.tb tr:first-child td{border:0}.tb td:last-child{text-align:right}
+.prog{height:6px;border-radius:6px;background:#e6eaf0;overflow:hidden;margin-top:7px}.prog i{display:block;height:100%;border-radius:6px;background:var(--blue)}
+.pos{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;height:calc(100% - 62px)}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-content:start}
+.tiles button{text-align:left;background:#fff;border:1px solid var(--line);border-radius:15px;padding:10px 12px 12px;transition:.2s;line-height:1.3;font-size:13.5px}.tiles button:hover{border-color:#8db8fb;box-shadow:0 8px 20px #1668e81f}.tiles button:active{transform:scale(.96)}
+.tiles svg{width:100%;height:168px;background:#f1f4f8;border-radius:10px;display:block;margin-bottom:10px}.tiles b{display:block;font-weight:600}
+.find{display:flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px;color:var(--mut);margin-bottom:12px}
+.bill{background:#fff;border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;padding:16px 18px;overflow:hidden}
+.its{flex:1;overflow-y:auto;margin:6px 0}.its .li{animation:sw .35s var(--e)}
+.qty{display:flex;align-items:center;gap:7px}.qty button{width:28px;height:28px;border-radius:8px;background:#eef1f5;display:grid;place-items:center}
+.pay{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0 10px}.pay button{min-height:44px;border-radius:11px;background:#eef1f5;font-weight:500;display:flex;align-items:center;justify-content:center;gap:6px}.pay [aria-pressed=true]{background:var(--soft);color:#0f55c4;box-shadow:inset 0 0 0 1.5px var(--blue)}
+.toast{position:absolute;right:20px;bottom:20px;display:flex;gap:12px;align-items:center;background:#0d0f14;color:#fff;border-radius:16px;padding:12px 18px 12px 12px;box-shadow:0 18px 50px #0d0f1455;animation:ts 4.1s var(--e) both}.toast .ic{width:38px;height:38px;border-radius:11px;background:var(--blue);display:grid;place-items:center}.toast b{display:block;font-weight:600;font-size:16px}@keyframes ts{0%{opacity:0;transform:translateY(26px) scale(.94)}14%,84%{opacity:1;transform:none}100%{opacity:0;transform:translateY(10px)}}
+.demo{font-size:14px;color:#98a1b3;margin-top:20px}
+@media(max-width:900px){.app{grid-template-columns:minmax(0,1fr);height:auto;max-height:none}.sb{display:none}.main{padding:18px 16px}.tiles svg{height:70px}.bars{height:150px}.pos{height:auto}.gw,.pos{grid-template-columns:minmax(0,1fr)}.its{max-height:230px}}
+@media(max-width:560px){.g2:not(.k),.g3:not(.k){grid-template-columns:minmax(0,1fr)}.g3.k{gap:8px}.g3.k .pn{padding:12px}.g3.k .fig{font-size:21px}.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.tiles button:nth-child(n+7){display:none}.top h3{width:100%}.top .chip{display:none}.fig{font-size:29px}}
+</style>
+<div class="stage"><div class="app" id="app" role="tabpanel"></div></div>
+<p class="demo">Sample data. The Shop screen is a preview of the product we’re building now.</p>
+</section>
+
+<style>
+.dark{background:#000;color:#fff;position:relative}
+.said{max-width:1000px;margin:auto;padding:clamp(60px,9vw,130px) 24px clamp(90px,12vw,190px);text-align:center;font-size:clamp(30px,4.6vw,60px);font-weight:600;letter-spacing:-.042em;line-height:1.12;text-wrap:balance}
+.said span{color:color-mix(in srgb,#fff calc(var(--k,1)*100%),#59606e)}
+.story{height:620vh;position:relative}.pin{position:sticky;top:0;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:radial-gradient(90% 70% at 62% 45%,#0b1a3a,#05080f 75%)}
+#world{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1s}#world.go{opacity:1}
+.pin::before,.pin::after{content:"";position:absolute;z-index:1;pointer-events:none;inset:0}.pin::before{background:linear-gradient(#000,#0000 16%,#0000 66%,#000000d9 86%,#000)}.pin::after{background:linear-gradient(90deg,#03060cf2 8%,#03060c80 34%,#0000 52%)}
+.sx{position:absolute;z-index:2;left:var(--g);top:50%;width:min(430px,38vw);transform:translateY(calc(-50% + 34px));opacity:0;visibility:hidden;transition:opacity .45s,transform .7s var(--e),visibility 0s .45s}
+.sx.up{transform:translateY(calc(-50% - 34px))}.sx.on{opacity:1;visibility:visible;transform:translateY(-50%);transition-delay:.12s,.12s,0s}
+.sx h2{font-size:clamp(34px,4.3vw,60px)}.sx p{font-size:19px;color:#c3cad8;margin-top:18px}.sx small{display:inline-flex;align-items:center;gap:7px;margin-top:18px;font-size:14px;color:#9ec5ff}
+.tg{position:absolute;z-index:2;left:0;top:0;background:#fff;color:#000;font-weight:600;font-size:14px;border-radius:11px;padding:7px 12px;white-space:nowrap;box-shadow:0 10px 30px #0009;will-change:transform;opacity:0;transition:opacity .3s}.tg::after{content:"";position:absolute;left:50%;bottom:-4px;width:10px;height:10px;background:#fff;transform:translateX(-50%) rotate(45deg);border-radius:2px}
+.way{position:absolute;z-index:3;left:var(--g);right:var(--g);bottom:26px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.way{gap:18px}.way button{min-height:88px;text-align:left;font-size:15px;color:#a9b2c3;display:flex;flex-direction:column;justify-content:flex-start;gap:2px;line-height:1.35}.way span{display:flex;align-items:center;gap:6px;font-weight:500}.way .i{color:#4c93ff;width:0;opacity:0;transition:.5s var(--e)}.way .ok .i{width:1.1em;opacity:1}.way small{font-size:13.5px;opacity:0;transform:translateY(8px);transition:.5s var(--e)}.way .ok small{opacity:1;transform:none}.way .ok span{color:#fff}.way button::before{content:"";flex:none;margin-bottom:11px;height:3px;border-radius:3px;width:100%;background:linear-gradient(90deg,#4c93ff var(--w,0%),#ffffff2e var(--w,0%))}.way [aria-current=true]{color:#fff}
+@media(max-width:820px){.pin::after{background:linear-gradient(#03060cf2 18%,#03060c80 36%,#0000 50%)}.sx{top:84px;width:auto;right:24px;transform:translateY(24px)}.sx.up{transform:translateY(-24px)}.sx.on{transform:none}.sx h2{font-size:34px}.sx p{font-size:16.5px;margin-top:10px}.sx small{margin-top:10px}
+.way{gap:7px;bottom:18px}.way button{min-height:44px;justify-content:center}.way button::before{margin:0}.way span,.way small{display:none}}
+@media (prefers-reduced-motion:reduce){.story{height:auto}}
+</style>
+<section class="dark"><p class="said" id="said">One box passes through a factory, a truck, a warehouse, a scooter and a shop. Most of the time it leaves five different notebooks behind. Here it leaves one clean trail.</p>
+<div class="story" id="journey"><div class="pin" id="pin"><canvas id="world" aria-hidden="true"></canvas><div id="sxs"></div><div class="tg" id="tg" aria-hidden="true"></div><div class="way" id="way"></div></div></div></section>
+
+<style>
+.sec{background:var(--bg);padding:clamp(84px,10vw,150px) var(--g)}.sec.w{background:#fff}.sec.first{border-radius:36px 36px 0 0;margin-top:-36px;position:relative}
+.hd{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 60px;align-items:end;margin-bottom:clamp(36px,4.6vw,64px)}
+.hd .who{grid-column:1/-1;display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px;color:var(--blue)}
+.hd p:not(.who){font-size:19px;color:var(--mut);max-width:32em}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.c{grid-column:span 2;background:#fff;border-radius:28px;overflow:hidden;position:relative;display:flex;flex-direction:column;min-height:440px;isolation:isolate}
+.w .c{background:var(--bg)}
+.c.s3{grid-column:span 3}.c.s4{grid-column:span 4}.c.blue{background:var(--blue);color:#fff}.c.dark{background:#0b0e15;color:#fff}.c.sky1{background:#d5e6ff}
+.c .t{padding:28px 30px 0}.c .t p{color:var(--mut);margin-top:7px;font-size:16px;max-width:31em}.c.blue .t p{color:#dbe8ff}.c.dark .t p{color:#a9b2c3}.c.sky1 .t p{color:#3c4a63}
+.v{flex:1;padding:26px 30px 30px;display:flex;flex-direction:column;justify-content:flex-end;font-size:14px;line-height:1.4;color:var(--ink)}
+.ui{background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 1px 2px #0d0f1414,0 18px 44px #0d0f141a}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.c{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 85%}@keyframes rise{from{transform:perspective(1200px) translateY(90px) rotateX(9deg) scale(.94)}}.hd h2{animation:hup linear both;animation-timeline:view();animation-range:entry 0% cover 34%}@keyframes hup{from{transform:translateY(56px)}}}}
+.c::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:inherit;opacity:0;transition:opacity .35s;background:radial-gradient(420px circle at var(--x,50%) var(--y,50%),#4c93ff24,#0000 70%);box-shadow:inset 0 0 0 1.5px #4c93ff59}@media(hover:hover){.c:hover::after{opacity:1}.v>.ui,.v>div>.al{transition:transform .5s var(--e)}.c:hover .v>.ui{transform:translateY(-6px)}}
+@media(max-width:980px){.c,.c.s4,.c.s3{grid-column:span 3}.c.full{grid-column:1/-1}}
+@media(max-width:680px){.hd{grid-template-columns:minmax(0,1fr)}.bento{gap:14px}.c,.c.s3,.c.s4{grid-column:1/-1;min-height:400px}.c .t{padding:24px 22px 0}.v{padding:22px}}
+/* route card */
+.field{display:grid;grid-template-columns:minmax(0,1fr) 270px;flex:1}
+.field .t{padding-bottom:28px;display:flex;flex-direction:column}.field .t .btns{display:grid;gap:4px;margin-top:auto;padding-top:24px}
+.fb{text-align:left;padding:11px 14px;border-radius:13px;display:flex;gap:11px;align-items:center;min-height:46px;font-weight:500;color:#dbe8ff;transition:.25s;margin-left:-14px}.fb[aria-pressed=true]{background:#fff;color:#0c3f94}.fb:hover:not([aria-pressed=true]){background:#ffffff1f}
+.ph{width:270px;height:548px;border-radius:44px;background:#06080d;padding:9px;margin:34px 0 -60px -14px;box-shadow:0 0 0 1.5px #ffffff40,0 30px 70px #04235c99}
+.ps{background:var(--bg);border-radius:36px;height:100%;overflow:hidden;display:flex;flex-direction:column;color:var(--ink);font-size:13.5px;line-height:1.35}
+.ps .st{display:flex;justify-content:space-between;padding:12px 22px 6px;font-weight:600;font-size:13px}.ps .bd{padding:8px 14px;animation:sw .5s var(--e)}
+.ps h5{margin:0 4px 12px;font-size:21px;letter-spacing:-.035em;font-weight:600}
+.map{height:150px;border-radius:18px;background:#dfe8f4;margin-bottom:10px;overflow:hidden}.map svg{width:100%;height:100%;display:block}
+.pl{background:#fff;border-radius:15px;padding:11px 13px;margin-bottom:8px;display:flex;align-items:center;gap:10px}.pl>div{flex:1}.pl small{display:block;color:var(--mut);font-size:12.5px}
+.pb{background:var(--blue);color:#fff;border-radius:14px;padding:13px;text-align:center;font-weight:500;margin-top:10px}
+.route{stroke-dasharray:1;animation:dr 2.4s var(--e)}
+@media(max-width:680px){.field{grid-template-columns:minmax(0,1fr)}.ph{margin:4px auto -90px}}
+/* alerts */
+.al{display:flex;gap:12px;align-items:center;background:#ffffffeb;border-radius:18px;padding:12px 14px;margin-top:9px;color:var(--ink);box-shadow:0 8px 24px #0d0f141f}.al .ic{width:36px;height:36px;border-radius:10px;background:var(--ink);color:#fff;display:grid;place-items:center;flex:none}.al>div{flex:1}.al small{color:var(--mut);display:block;font-size:13px}.al:first-child{animation:drop .7s var(--e)}@keyframes drop{from{opacity:0;transform:translateY(-34px) scale(.94)}}
+/* flow */
+.stp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}.stp button{min-height:44px;border-radius:12px;background:#e9edf3;font-weight:500;font-size:14px;transition:.25s}.stp [aria-pressed=true]{background:var(--ink);color:#fff}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line)}.kv:first-of-type{border:0}.kv span{color:var(--mut)}.kv b{font-weight:600}
+.slab{position:relative;height:12px;border-radius:12px;background:#ffffff24;margin:18px 0 12px}.slab i{position:absolute;inset:0 auto 0 0;border-radius:12px;background:linear-gradient(90deg,#2f7df6,#8fd0ff)}
+.slab b{position:absolute;top:-4px;width:20px;height:20px;border-radius:50%;background:#0b0e15;border:3px solid #56606f;transform:translateX(-50%)}.slab b.ok{border-color:#8fd0ff}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:0;cursor:grab}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--c,#1668e8) var(--p,50%),var(--tr,#dfe4ec) var(--p,50%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px #0d0f1426,0 3px 10px #0d0f1438;margin-top:-9px}
+input[type=range]::-moz-range-track{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--c,#1668e8) var(--p,50%),var(--tr,#dfe4ec) var(--p,50%))}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border:0;border-radius:50%;background:#fff;box-shadow:0 0 0 1px #0d0f1426,0 3px 10px #0d0f1438}
+</style>
+<section class="sec first" id="distributors"><div class="hd"><p class="who">{{truck}}Grid for distributors</p><h2>Your field team and your office, finally on one page</h2><p>Already running a working distribution business every day, from the morning check-in to the last payment.</p></div>
+<div class="bento">
+<div class="c s4 blue full"><div class="field"><div class="t"><h3>The whole sales day, in his pocket</h3><p>He checks in at the office, follows his route, takes orders with live stock and collects payment at the counter.</p><div class="btns" id="fb"></div></div><div class="ph"><div class="ps" id="ps"></div></div></div></div>
+<div class="c sky1"><div class="t"><h3>Know the moment it happens</h3><p>Orders, payments, visits and expenses reach your phone.</p></div><div class="v"><div id="alerts"></div></div></div>
+<div class="c"><div class="t"><h3>Quote, draft, invoice</h3><p>No bill goes out by mistake, and stock is checked before you confirm.</p></div><div class="v"><div class="stp" id="stp"></div><div class="ui" id="inv"></div></div></div>
+<div class="c"><div class="t"><h3>Returns without the bill hunt</h3><p>Pick the product. Grid finds every invoice it was on and starts with the oldest.</p></div><div class="v"><div class="ui" id="ret"></div></div></div>
+<div class="c dark"><div class="t"><h3>Incentives that explain themselves</h3><p>Pay grows with what he collects, live in payroll.</p></div><div class="v" style="color:#fff"><span style="color:#a9b2c3">Collected this month</span><div class="fig tn" id="cf" style="font-size:44px"></div><div class="slab"><i id="ci"></i><b style="left:40%"></b><b style="left:60%"></b><b style="left:80%"></b></div><input type="range" id="cr" min="0" max="250000" step="5000" value="165000" aria-label="Amount collected this month" style="--c:#8fd0ff;--tr:#ffffff24"><div class="sp" style="border-top:1px solid #ffffff24;padding-top:14px;margin-top:4px"><span>Salary plus incentive</span><b class="tn" id="cs" style="font-size:20px"></b></div></div></div>
+<div class="c s3"><div class="t"><h3>GST month, closed in minutes</h3><p>Your accountant gets his own login with only what he needs to file.</p></div><div class="v"><div class="ui" id="gst"></div></div></div>
+<div class="c s3"><div class="t"><h3>Every rupee has an owner</h3><p>Outstanding by shop and route, with what each salesman is still holding.</p></div><div class="v"><div class="ui" id="out"></div></div></div>
+</div></section>
+
+<style>
+.cost{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding:30px;flex:1}
+.cost .t{padding:0}.cost label{display:grid;grid-template-columns:1fr auto;font-size:15px;font-weight:500}.cost input{grid-column:1/-1;height:36px}
+.stack{display:flex;flex-direction:column;border-radius:20px;overflow:hidden;min-height:430px;color:#fff}.stack div{display:flex;justify-content:space-between;align-items:center;padding:0 20px;min-height:42px;flex:1 1 0;transition:flex-grow .5s var(--e);font-size:14.5px;font-weight:500}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;border-top:1px solid var(--line);padding:22px 30px 28px}.tri b{display:block;font-size:clamp(21px,3vw,38px);font-weight:600;letter-spacing:-.045em}.tri span{font-size:14px;color:var(--mut)}
+@media(max-width:760px){.cost{grid-template-columns:minmax(0,1fr);padding:22px}.stack{min-height:340px}.tri{padding:20px 22px;gap:8px}}
+.ui.tl{position:relative;padding-left:50px}.tl::before{content:"";position:absolute;left:24px;top:36px;bottom:44px;width:2px;background:linear-gradient(var(--blue) 62%,#d5dbe5 62%)}
+.tl div{position:relative;padding:9px 0}.tl div::before{content:"";position:absolute;left:-32px;top:14px;width:14px;height:14px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px #fff}.tl .nx::before{background:#d5dbe5}.tl .now::after{content:"";position:absolute;left:-32px;top:14px;width:14px;height:14px;border-radius:50%;background:var(--blue);animation:pg 2s infinite}@keyframes pg{to{transform:scale(2.6);opacity:0}}
+</style>
+<section class="sec w" id="manufacturers"><div class="hd"><p class="who">{{factory}}Grid for manufacturers</p><h2>See the real cost inside every box</h2><p>From the supplier’s quote to your distributor’s shelf, each batch carries its own cost.</p></div>
+<div class="bento">
+<div class="c s4 full"><div class="cost"><div style="display:flex;flex-direction:column"><div class="t"><h3>Build a price from the ground up</h3><p>Move any cost and watch the distributor price follow.</p></div><div id="sl" style="margin-top:auto;padding-top:22px"></div></div><div class="stack" id="stack"></div></div><div class="tri"><div><b class="tn" id="r0"></b><span>One unit costs</span></div><div><b class="tn" id="r1"></b><span>Distributor price</span></div><div><b class="tn" id="r2"></b><span>With 18% GST</span></div></div></div>
+<div class="c"><div class="t"><h3>Follow the shipment</h3><p>Received, damaged and short pieces counted at every stop.</p></div><div class="v"><div class="ui tl"><div>Approved<small class="sm">8,000 pieces, rate locked</small></div><div>Left the supplier<small class="sm">160 cartons</small></div><div class="now"><b>Quality check</b><small class="sm">7,940 passed, 60 rejected</small></div><div class="nx">Packing<small class="sm">Box, manual and seal</small></div><div class="nx">Your warehouse<small class="sm">Ready to sell</small></div></div></div></div>
+<div class="c"><div class="t"><h3>Compare suppliers fairly</h3><p>RMB, USD or INR, all shown in rupees.</p></div><div class="v"><div class="ui" id="quo"></div></div></div>
+<div class="c"><div class="t"><h3>Print only what’s approved</h3><p>Packaging designs move through review, version by version.</p></div><div class="v"><div class="ui"><svg viewBox="0 0 280 150" style="width:100%;border-radius:12px;display:block;margin-bottom:12px"><defs><linearGradient id="bx" x2="1" y2="1"><stop stop-color="#2f7df6"/><stop offset="1" stop-color="#0c48ad"/></linearGradient></defs><path fill="#e8eef7" d="M0 0h280v150H0z"/><path fill="#c9d6ea" d="M70 124h150l24 12H48z"/><path fill="url(#bx)" d="M88 26h74v102H88z"/><path fill="#0a3a8c" d="M162 26l32-10v98l-32 14z"/><path fill="#6da7ff" d="M88 26l30-10h76l-32 10z"/><path fill="#fff" d="M98 40h34v5H98zM98 50h22v3H98z"/><rect x="108" y="66" width="34" height="42" rx="7" fill="#fff"/><path d="M118 66v-9M132 66v-9" stroke="#fff" stroke-width="4"/></svg><div class="sp"><div><b style="font-weight:600">65W charger box</b><small class="sm">Version 3</small></div><button class="chip am" id="appr" style="min-height:40px;padding:0 14px;font-size:14px">Approve</button></div></div></div></div>
+<div class="c blue"><div class="t"><h3>Your invoice becomes their purchase</h3><p>When your distributor is on Grid too, nobody types the bill twice.</p></div><div class="v"><div class="ui" id="hand"></div></div></div>
+</div></section>
+
+<style>
+.scan{position:relative;overflow:hidden}.scan::after{content:"";position:absolute;left:0;right:0;height:60px;top:-60px;background:linear-gradient(#1668e800,#1668e838);border-bottom:2px solid var(--blue);animation:sc 3.4s ease-in-out infinite}@keyframes sc{0%{top:-62px}55%,100%{top:100%}}
+</style>
+<section class="sec" id="shops"><div class="hd"><p class="who">{{store}}Grid for shops</p><h2>A counter that keeps up with the queue</h2><p>Made for shops that sell phones and accessories. We’re building it now, and trials open to the first shops soon.</p></div>
+<div class="bento">
+<div class="c s3 dark"><div class="t"><h3>No phone leaves without its IMEI</h3><p>Scan it once when it arrives and again when it sells. Find any old bill by IMEI or mobile number.</p></div><div class="v"><div class="ui" id="imei"></div></div></div>
+<div class="c s3 sky1"><div class="t"><h3>Photograph the bill, skip the typing</h3><p>Grid reads the supplier’s bill. You check it, then stock goes up.</p></div><div class="v"><div class="ui scan" id="scan"></div></div></div>
+<div class="c"><div class="t"><h3>Repairs, start to handover</h3><p>Job card, estimate, advance and parts.</p></div><div class="v"><div class="ui" id="rep"></div></div></div>
+<div class="c"><div class="t"><h3>Each counter closes itself</h3><p>Two or three counters, each with its own login.</p></div><div class="v"><div class="ui" id="cls"></div></div></div>
+<div class="c blue"><div class="t"><h3>Be one of the first shops</h3><p>Tell us how your counter works today. Early shops will decide what we build first.</p></div><div class="v"><a class="btn b1" href="#start">Join the trial list</a></div></div>
+</div></section>
+
+<style>
+.fx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 32px}.fx .i{width:24px;height:24px;color:var(--blue);margin-bottom:12px}.fx h3{font-size:18px;margin-bottom:8px}.fx p{color:var(--mut);font-size:15.5px;padding:3px 0;line-height:1.4}
+.ft{display:inline-flex;gap:4px;background:#eceff4;border-radius:14px;padding:4px;margin-bottom:44px}.ft button{min-height:44px;padding:0 18px;border-radius:11px;font-weight:500;font-size:15px;color:#4b5160}.ft [aria-selected=true]{color:var(--ink)}
+.tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;border-top:1px solid var(--line);margin-top:clamp(56px,7vw,96px);padding-top:44px}.tr p{color:var(--mut);margin-top:6px;font-size:16px}
+.tr .i{width:24px;height:24px;margin-bottom:12px}
+@media(max-width:980px){.fx{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 22px}.tr{grid-template-columns:minmax(0,1fr);gap:28px}}@media(max-width:420px){.ft button{padding:0 12px}}
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:40px 80px}.faq details{border-top:1px solid #d5dae3}.faq details:last-child{border-bottom:1px solid #d5dae3}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:21px 0;font-size:19px;font-weight:500;letter-spacing:-.015em}.faq summary::-webkit-details-marker{display:none}.faq summary .i{transition:transform .3s var(--e);color:var(--mut)}.faq [open] summary .i{transform:rotate(45deg)}.faq details p{color:var(--mut);padding:0 40px 24px 0}
+@media(max-width:860px){.faq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec w" id="features"><h2 style="margin-bottom:32px">Everything in Grid</h2><div class="ft" role="tablist" aria-label="Features by product" id="ft"></div><div class="fx" id="fx"></div>
+<div class="tr"><div>{{lock}}<h3>Your books stay yours</h3><p>Every business is kept apart. Factories, distributors and shops can’t open each other’s records.</p></div><div>{{user-round-check}}<h3>Each person sees their part</h3><p>Owner, manager, billing, warehouse, salesman and accountant get their own login and only their own screens.</p></div><div>{{monitor-smartphone}}<h3>Phone and PC</h3><p>Open it in the browser or install it like an app. Nothing to set up on a server.</p></div></div></section>
+
+<section class="sec" id="questions"><div class="faq"><h2>Good questions</h2><div>
+<details open><summary>Can I bill GST and non-GST brands together?{{plus}}</summary><p>Yes. Each brand has its own invoice numbers and its own GST setting. Non-GST bills stay out of your GST reports, and you can view stock and sales brand by brand.</p></details>
+<details><summary>What does my accountant get?{{plus}}</summary><p>A separate login with only GST sales and GST purchases, month by month, with invoice PDFs, an Excel file and a GSTR-1 JSON file.</p></details>
+<details><summary>What if the salesman forgets to enter an order?{{plus}}</summary><p>The office can enter it for him and choose his name, so it still counts towards his target. You can change the name later.</p></details>
+<details><summary>Does it work without internet?{{plus}}</summary><p>No. Grid needs a connection, on the phone and on the PC.</p></details>
+<details><summary>Is the shop product ready?{{plus}}</summary><p>Not yet. It’s being built for shops that sell phones and accessories. Leave your number and we’ll call when trials open.</p></details>
+</div></div></section>
+
+<style>
+.end{position:relative;background:#000;color:#fff;overflow:hidden;padding:clamp(100px,13vw,180px) 20px clamp(250px,30vw,400px);text-align:center;border-radius:36px 36px 0 0;margin-top:-36px}.end>*:not(.sky){position:relative}.end h2{font-size:clamp(40px,6.4vw,88px);max-width:12em;margin:auto}
+.end form{max-width:760px;margin:40px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;text-align:left}
+.end label{font-size:14px;color:#c3cad8}.end input,.end select{display:block;width:100%;margin-top:7px;min-height:52px;border-radius:14px;border:1px solid #ffffff3d;background:#10141dcc;color:#fff;font:16px Geist,sans-serif;padding:0 15px}
+.end option{color:#000}.end form .btn{grid-column:1/-1;min-height:54px}.end [role=status]{grid-column:1/-1;text-align:center;min-height:1.6em}
+footer{overflow:hidden;background:#000;color:#aeb6c5;padding:0 var(--g) 34px}footer div{border-top:1px solid #ffffff24;padding-top:26px;display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;font-size:15px}footer .logo{color:#fff;margin-right:auto}footer a{padding:9px 0}footer a:hover{color:#fff}
+@media(max-width:680px){.end form{grid-template-columns:minmax(0,1fr)}footer .logo{width:100%}}
+</style>
+<section class="end" id="start"><canvas class="sky" id="sky2" aria-hidden="true"></canvas><h2>Bring your business onto Grid</h2>
+<form id="lead"><label>Your name<input id="f-name" name="name" autocomplete="name" required></label><label>Phone or WhatsApp<input id="f-phone" name="phone" type="tel" autocomplete="tel" required></label><label>What do you run?<select id="f-type" name="type"><option>Distribution business</option><option>Manufacturing or brand</option><option>Retail shop</option></select></label><button class="btn b1">Request access</button><p role="status" id="fs"></p></form></section>
+</main>
+<footer><div><a class="logo" href="#top"><!--MARK--><span><span class="cq">CONQRETE</span> Grid</span></a><a href="#distributors">Distributors</a><a href="#manufacturers">Manufacturers</a><a href="#shops">Shops</a><a href="#features">All features</a><a href="#questions">Questions</a></div></footer>
+
+<script>
+{
+// Where "Request access" sends its data. Leave empty until the service is connected.
+const LEADS_ENDPOINT='';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const I=n=>`<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const inr=(n,d=0)=>'₹'+n.toLocaleString('en-IN',{minimumFractionDigits:d,maximumFractionDigits:d});
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const pick=(root,sel,b,attr)=>root.querySelectorAll(sel).forEach(x=>x.setAttribute(attr,x===b));
+
+const pill=root=>{const p=document.createElement('i');p.className='pill';root.prepend(p);const go=()=>{const b=root.querySelector('[aria-selected=true]');p.style.width=b.offsetWidth+'px';p.style.height=b.offsetHeight+'px';p.style.transform=`translate(${b.offsetLeft}px,${b.offsetTop}px)`};new ResizeObserver(go).observe(root);root.addEventListener('click',()=>requestAnimationFrame(go));go()};
+if(!calm){const nm=$('.nav .mk');nm.classList.add('in0');setTimeout(()=>nm.classList.remove('in0'),1800)}
+/* ---------- product window ---------- */
+const side=(co,sub,ini,items)=>`<aside class="sb" aria-hidden="true"><div class="co"><i>${ini}</i><div>${co}<small>${sub}</small></div></div>${items.map((x,i)=>`<span class="n ${x[3]?'on':''}">${I(x[0])}${x[1]}${x[2]?`<b>${x[2]}</b>`:''}</span>`).join('')}<div class="me"><span class="av">OW</span><div>Owner<small class="sm">All access</small></div></div></aside>`;
+const path=(d,w=300,h=80)=>{const m=Math.max(...d)*1.08,lo=Math.min(...d)*.72,p=d.map((v,i)=>[i*w/(d.length-1),h-(v-lo)/(m-lo)*h]);return p.map((a,i)=>i?`C${(p[i-1][0]+a[0])/2} ${p[i-1][1]} ${(p[i-1][0]+a[0])/2} ${a[1]} ${a[0]} ${a[1]}`:`M${a[0]} ${a[1]}`).join('')};
+const area=(d,c,id)=>`<svg class="line" viewBox="0 0 300 84" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="${id}" x2="0" y2="1"><stop stop-color="${c}" stop-opacity=".22"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></linearGradient></defs><path d="${path(d)}V84H0z" fill="url(#${id})"/><path class="p" pathLength="1" vector-effect="non-scaling-stroke" style="stroke-dasharray:none" d="${path(d)}" stroke="${c}"/></svg>`;
+const PD={Today:[74200,58600,'8%','6%',[3,5,9,14,22,31,38,52,61,74],[2,4,7,9,18,22,30,41,50,58]],Week:[486300,392450,'9%','4%',[62,71,58,80,76,65,74],[48,60,51,62,55,57,58]],Month:[1842600,1408250,'12%','7%',[48,60,55,72,66,79,71,84,78,92,88,97],[40,46,52,49,61,58,66,63,72,70,78,81]],Year:[14265400,12938700,'18%','15%',[70,78,74,88,93,102,110,121,142],[64,70,72,80,86,95,101,113,129]]};
+let per='Month';
+const ring=p=>`<svg class="ring" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15"/><circle class="v" cx="18" cy="18" r="15" pathLength="100" stroke-dasharray="${p} 100"/></svg>`;
+function dist(){const d=PD[per];return `<div class="main"><div class="top"><h3>Sales and collections</h3><span class="chip">${I('clock')}Updated just now</span><div class="seg" id="seg">${Object.keys(PD).map(k=>`<button aria-pressed="${k===per}">${k}</button>`).join('')}</div></div>
+<div class="g g2"><div class="pn"><div class="sp"><h4>Sales</h4><span class="chip gr">Up ${d[2]}</span></div><div class="fig tn">${inr(d[0])}</div>${area(d[4],'#1668e8','a1')}</div><div class="pn"><div class="sp"><h4>Collections</h4><span class="chip gr">Up ${d[3]}</span></div><div class="fig tn">${inr(d[1])}</div>${area(d[5],'#0b9a78','a2')}</div></div>
+<div class="g gw" style="margin-top:14px"><div class="pn"><div class="sp"><h4>Sales over time</h4><span class="chip">Cash 38%, UPI 62%</span></div><div class="bars">${d[4].map((v,i,a)=>`<i style="height:${v/Math.max(...a)*100}%;animation-delay:${i*30}ms"></i>`).join('')}</div></div>
+<div class="pn"><h4 style="margin-bottom:6px">Salesmen, target this month</h4>${[['Sagar P.','₹6,12,400',86],['Imran S.','₹5,48,900',74],['Rohit K.','₹4,21,300',58],['Vijay D.','₹2,60,000',45]].map(s=>`<div class="li">${ring(s[2])}<div><b>${s[0]}</b><small class="tn">${s[1]}</small></div><b class="tn">${s[2]}%</b></div>`).join('')}</div></div></div>`}
+const manu=()=>`<div class="main"><div class="top"><h3>Supply</h3><span class="chip bl">1 RMB = ₹12.50, locked</span></div><div class="g g3 k">${[['On the way','12,000'],['In quality check','3,400'],['Ready to sell','18,600']].map(x=>`<div class="pn"><h4>${x[0]}</h4><div class="fig tn">${x[1]}</div></div>`).join('')}</div>
+<div class="g gw" style="margin-top:14px"><div class="pn"><h4 style="margin-bottom:4px">Purchase orders</h4><table class="tb">${[['65W charger','Order 0014, 8,000 pieces','Quality check','bl',62],['Type-C cable','Order 0013, 12,000 pieces','On the way','am',44],['10,000 mAh power bank','Order 0012, 3,000 pieces','Received','gr',100],['Charger box, version 3','Order 0011, 8,000 pieces','To approve','vi',8],['30W charger','Order 0010, 5,000 pieces','Received','gr',100]].map(r=>`<tr><td><b style="font-weight:600">${r[0]}</b><small class="sm">${r[1]}</small></td><td style="width:26%;padding-inline:14px"><div class="prog"><i style="width:${r[4]}%"></i></div></td><td><span class="chip ${r[3]}">${r[2]}</span></td></tr>`).join('')}</table></div>
+<div class="pn"><h4>Cost of one 65W charger</h4><div class="fig tn">₹326.90</div>${[['Factory price','₹241.00'],['Shipping and duty','₹71.50'],['Packaging','₹6.40'],['Packing labour','₹2.00'],['Freight','₹6.00']].map(r=>`<div class="kv"><span>${r[0]}</span><b class="tn">${r[1]}</b></div>`).join('')}<div class="kv" style="border-color:#0d0f14"><b>Sell at 25% margin</b><b class="tn">₹408.63</b></div></div></div></div>`;
+const ic={cable:'<path d="M30 62V40a13 13 0 0126 0v16a12 12 0 0024 0V34" fill="none" stroke="#0d0f14" stroke-width="5"/><path fill="#1668e8" d="M73 18h14v17H73zM23 60h14v17H23z"/>',chg:'<path stroke="#9aa5b8" stroke-width="5" d="M46 26V12M64 26V12"/><rect x="34" y="25" width="42" height="56" rx="9" fill="#0d0f14"/><path fill="#2b313d" d="M62 25h5a9 9 0 019 9v38a9 9 0 01-9 9h-5z"/><path d="M46 66h12" stroke="#4c93ff" stroke-width="4" stroke-linecap="round"/>',bank:'<rect x="35" y="12" width="40" height="68" rx="9" fill="#1668e8"/><path fill="#0f55c4" d="M62 12h4a9 9 0 019 9v50a9 9 0 01-9 9h-4z"/><g fill="#fff"><circle cx="44" cy="23" r="2"/><circle cx="51" cy="23" r="2"/></g>',bud:'<path fill="#c3cddd" d="M43 38V24a6 6 0 0112 0v14zM59 38V24a6 6 0 0112 0v14z"/><rect x="29" y="36" width="56" height="42" rx="18" fill="#0d0f14"/><path d="M29 52h56" stroke="#343b48" stroke-width="2"/>',phone:'<rect x="37" y="9" width="38" height="74" rx="8" fill="#0d0f14"/><rect x="40" y="12" width="32" height="68" rx="5.5" fill="#78b2ff"/><path fill="#1668e8" d="M40 56q16-20 32-5v23.500a5.500 5.500 0 01-5.500 5.500h-21a5.500 5.500 0 01-5.500-5.500z"/>',cover:'<rect x="36" y="10" width="40" height="72" rx="10" fill="#79c9b0"/><rect x="41" y="16" width="17" height="21" rx="6" fill="#0d0f14"/><circle cx="49.500" cy="22" r="3.200" fill="#8fa3bd"/><circle cx="49.500" cy="31" r="3.200" fill="#8fa3bd"/>',glass:'<path fill="#b9d6ff" d="M42 14l34 5-5 62-34-5z"/><path d="M49 28l17 33M58 26l8 16" stroke="#fff" stroke-width="3.500"/>',neck:'<path d="M35 68V42a21 21 0 0142 0v26" fill="none" stroke="#0d0f14" stroke-width="6.500"/><rect x="28" y="64" width="14" height="16" rx="6" fill="#1668e8"/><rect x="70" y="64" width="14" height="16" rx="6" fill="#1668e8"/>'};
+const P=[['Type-C cable',149,'cable'],['45W charger',699,'chg'],['Power bank',1299,'bank'],['Earbuds',999,'bud'],['Smartphone',12999,'phone',1],['Back cover',199,'cover'],['Screen glass',99,'glass'],['Neckband',599,'neck']];
+let bill={0:2,1:1},pay='UPI',done=false;
+const shop=()=>`<div class="main" style="height:100%"><div class="top"><h3>New bill</h3><span class="chip bl">Accessories counter</span></div><div class="pos"><div><div class="find">${I('scan-line')}Scan or search a product</div><div class="tiles">${P.map((p,i)=>`<button data-p="${i}"><svg viewBox="0 0 112 92" aria-hidden="true">${ic[p[2]]}</svg>${p[0]}<b class="tn">${inr(p[1])}</b></button>`).join('')}</div></div><div class="bill" id="bill"></div></div></div>`;
+function drawBill(){const b=$('#bill');if(!b)return;const e=Object.entries(bill),t=e.reduce((a,[i,q])=>a+P[i][1]*q,0);
+b.innerHTML=`<div class="sp"><b style="font-size:16px;font-weight:600">${done?'Bill saved':'Bill'}</b><button data-c style="min-height:36px;padding:0 6px;color:var(--mut)">${done?'New bill':'Clear'}</button></div><div class="its">${e.map(([i,q])=>`<div class="li"><div>${P[i][0]}<small class="tn">${P[i][3]?'IMEI 350000000000017':inr(P[i][1])+' each'}</small></div><span class="qty tn"><button data-m="${i}" aria-label="One less">${I('minus')}</button>${q}<button data-p="${i}" aria-label="One more">${I('plus')}</button></span></div>`).join('')||'<p class="sm" style="padding:30px 0;text-align:center;font-size:14px">Tap a product to start the bill</p>'}</div><div class="kv"><span>GST inside the price</span><b class="tn">${inr(t-t/1.18,2)}</b></div><div class="sp"><span>Total</span><span class="fig tn" style="margin:0">${inr(t)}</span></div><div class="pay">${[['Cash','banknote'],['UPI','qr-code'],['Card','credit-card']].map(x=>`<button aria-pressed="${pay===x[0]}" data-y="${x[0]}">${I(x[1])}${x[0]}</button>`).join('')}</div><button class="btn b3" data-s ${t?'':'disabled style="opacity:.4"'}>${done?I('check')+'Paid by '+pay:'Take '+inr(t)}</button>`}
+const app=$('#app');let cur=0;
+const S=[()=>side('Your Business','Distributor','YB',[['layout-dashboard','Command centre','',1],['receipt-indian-rupee','Invoices','24'],['route','Routes'],['store','Retailers'],['wallet','Collections','6'],['boxes','Inventory'],['undo-2','Returns'],['users','HR and payroll'],['file-check','GST filing']])+dist(),
+()=>side('Your Factory','Manufacturer','YF',[['layout-dashboard','Command centre'],['ship','Supply','4',1],['palette','Packaging','2'],['package','Packing'],['calculator','Costing'],['boxes','Inventory'],['receipt-indian-rupee','Invoices'],['truck','Distributors']])+manu(),
+()=>side('Your Shop','Accessories counter','YS',[['store','Home'],['scan-line','New bill','',1],['receipt-indian-rupee','Bills'],['boxes','Stock'],['file-text','Purchases'],['users','Customers'],['wrench','Repairs','3'],['wallet','Day closing']])+shop()];
+const draw=()=>{app.innerHTML=S[cur]();drawBill()};draw();
+$$('.tabs button').forEach(b=>b.onclick=()=>{cur=+b.dataset.a;pick($('.tabs'),'button',b,'aria-selected');draw()});pill($('.tabs'));
+app.onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(b.closest('#seg')){per=b.textContent;draw();return}
+ if(d.p!==undefined){if(done){done=false;bill={}}bill[d.p]=P[d.p][3]?1:(bill[d.p]||0)+1}else if(d.m!==undefined){if(--bill[d.m]<1)delete bill[d.m];done=false}else if(d.y){pay=d.y}else if('c'in d){bill={};done=false}else if('s'in d){done=true}else return;drawBill()};
+const tilt=()=>{const y=Math.min(1,Math.max(0,scrollY/(innerHeight*.62))),a=innerWidth<900?0:13;app.style.transform=calm||!a?'none':`rotateX(${(a*(1-y)).toFixed(2)}deg) scale(${(.95+.05*y).toFixed(3)})`;$('#nav').classList.toggle('dk',scrollY>30);$('#nav').classList.toggle('on',scrollY>$('.sec.first').offsetTop-60&&scrollY<$('.end').offsetTop-60)};
+addEventListener('scroll',tilt,{passive:true});addEventListener('resize',tilt);tilt();
+
+/* ---------- the window is alive ---------- */
+const LV=[['receipt-indian-rupee','New order from Sai Mobile',10000,0],['wallet','UPI payment, Om Accessories',6750,1],['receipt-indian-rupee','New order from Galaxy Mobile',7420,0],['wallet','Cash collected, New Star Telecom',3200,1]];let li=0;
+const live=()=>{if(cur||scrollY>innerHeight*1.4||document.hidden)return;const l=LV[li++%4],k=l[3],a=PD[per][k];for(const q in PD)PD[q][k]+=l[2];app.querySelector('.toast')?.remove();app.insertAdjacentHTML('beforeend',`<div class="toast" aria-hidden="true"><span class="ic">${I(l[0])}</span><div>${l[1]}<b class="tn">${inr(l[2])}</b></div></div>`);
+ const f=app.querySelectorAll('.g2 .fig')[k],t0=performance.now(),run=t=>{const x=Math.min(1,(t-t0)/900);f.textContent=inr(Math.round(a+l[2]*(1-(1-x)**3)));if(x<1&&f.isConnected)requestAnimationFrame(run)};requestAnimationFrame(run)};
+if(!calm)setInterval(live,4400);
+/* ---------- salesman phone ---------- */
+const map='<div class="map"><svg viewBox="0 0 240 150" preserveAspectRatio="xMidYMid slice"><g stroke="#fff" stroke-width="9" fill="none"><path d="M-5 40H250M-5 104H250M48-5V160M128-5V160M204-5V160"/><path d="M-5 150L128 40" stroke-width="6"/></g><path fill="#c5e6d2" d="M137 50h58v44h-58z"/><path class="route" pathLength="1" d="M22 104H48V40H128V104H204V62" fill="none" stroke="#1668e8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><g fill="#fff" stroke="#1668e8" stroke-width="4"><circle cx="48" cy="40" r="6"/><circle cx="128" cy="104" r="6"/></g><circle cx="204" cy="62" r="13" fill="#1668e8" opacity=".25"/><circle cx="204" cy="62" r="7" fill="#1668e8" stroke="#fff" stroke-width="3"/></svg></div>';
+const pl=(a,b,c)=>`<div class="pl"><div><b style="font-weight:600">${a}</b><small>${b}</small></div>${c}</div>`;
+const face='<svg viewBox="0 0 150 150" style="width:148px;display:block;margin:10px auto 18px"><defs><clipPath id="fc"><circle cx="75" cy="75" r="71"/></clipPath></defs><g clip-path="url(#fc)"><path fill="#cfe2ff" d="M0 0h150v150H0z"/><path fill="#1668e8" d="M14 150c4-32 30-42 61-42s57 10 61 42z"/><path fill="#a76a48" d="M62 88h26v22c0 9-26 9-26 0z"/><ellipse cx="75" cy="67" rx="27" ry="33" fill="#bd7d58"/><path fill="#17120f" d="M46 64c-4-29 13-40 31-39 19 1 32 15 27 39-4-13-9-19-17-20-14 4-31 2-35 5-3 4-5 9-6 15z"/><g fill="#17120f"><circle cx="65" cy="68" r="2.800"/><circle cx="85" cy="68" r="2.800"/></g><path d="M67 83q8 6 16 0" fill="none" stroke="#17120f" stroke-width="2.400" stroke-linecap="round"/></g><circle cx="75" cy="75" r="73" fill="none" stroke="#0b9a78" stroke-width="4"/></svg>';
+const F=[['camera','Selfie check-in','9:12',`<h5>Good morning, Sagar</h5>${face}${pl('Office','Your location matches',`<span class="chip gr">Inside</span>`)}<div class="pb">Check in</div>`],
+['map-pin','Today’s route','10:05',`<h5>Station Road</h5>${map}${pl('Sai Mobile','Next, 300 m away','<b>₹14,200</b>')}${pl('New Star Telecom','600 m away','<span class="chip gr">Clear</span>')}${pl('Om Accessories','1.1 km away','<b>₹6,750</b>')}`],
+['receipt-indian-rupee','Order at the counter','10:40',`<h5>Sai Mobile</h5>${pl('Type-C cable','20 × ₹95','<b>₹1,900</b>')}${pl('45W charger','10 × ₹420','<b>₹4,200</b>')}${pl('Power bank','5 × ₹780','<b>₹3,900</b>')}<div class="sp" style="padding:12px 6px 2px"><span>Total</span><b style="font-size:26px;letter-spacing:-.04em">₹10,000</b></div><div class="pb">Send to office</div>`],
+['wallet','Payment collected','4:20',`<h5>Collect payment</h5><div style="text-align:center;font-size:46px;font-weight:600;letter-spacing:-.05em;padding:14px 0 18px">₹6,000</div>${pl('UPI','Reference saved',`<span class="chip bl">${I('qr-code')}</span>`)}${pl('Oldest bill first','8,200 left on it','<span class="chip am">Part paid</span>')}<div class="pb" style="background:#0b7a48">Receipt sent</div>`]];
+$('#fb').innerHTML=F.map((f,i)=>`<button class="fb" data-i="${i}">${I(f[0])}${f[1]}</button>`).join('');
+let fi=1,hold=false;const phone=i=>{fi=i;pick($('#fb'),'button',$$('#fb button')[i],'aria-pressed');$('#ps').innerHTML=`<div class="st"><span>${F[i][2]}</span><span>Grid</span></div><div class="bd">${F[i][3]}</div>`};phone(1);
+$('#fb').onclick=e=>{const b=e.target.closest('button');if(b){hold=true;phone(+b.dataset.i)}};
+
+/* ---------- alerts ---------- */
+const A=[['receipt-indian-rupee','New order, ₹10,000','Sagar at Sai Mobile'],['wallet','₹6,000 collected by UPI','Sagar at Sai Mobile'],['map-pin','Checked in at Om Accessories','Imran, Bus Stand route'],['camera','Expense, ₹180 petrol','Rohit, receipt attached'],['undo-2','Return for 2 chargers','New Star Telecom']];
+let ai=0;const alerts=()=>$('#alerts').innerHTML=[0,1,2].map(k=>A[(ai-k+A.length*9)%A.length]).map((a,k)=>`<div class="al"><span class="ic">${I(a[0])}</span><div><b style="font-weight:600">${a[1]}</b><small>${a[2]}</small></div><small>${['now','2 min','9 min'][k]}</small></div>`).join('');alerts();
+const seen=new Set(),visIO=new IntersectionObserver(es=>es.forEach(e=>seen[e.isIntersecting?'add':'delete'](e.target.id)),{threshold:.4});[$('#alerts'),$('#ps')].forEach(x=>visIO.observe(x));
+if(!calm)setInterval(()=>{if(seen.has('alerts')){ai++;alerts()}if(seen.has('ps')&&!hold)phone((fi+1)%4)},3600);
+
+/* ---------- small cards ---------- */
+const ST=[['Quotation','vi','Stock is free, nothing held'],['Draft','am','35 pieces in stock, ready'],['Invoice','gr','GST split, stock held']];
+const inv=i=>{$('#stp').innerHTML=ST.map((s,k)=>`<button aria-pressed="${k===i}" data-i="${k}">${s[0]}</button>`).join('');$('#inv').innerHTML=`<div class="sp" style="margin-bottom:8px"><b style="font-weight:600">Sai Mobile</b><span class="chip ${ST[i][1]}">${ST[i][0]}</span></div><div class="kv"><span>Before GST</span><b class="tn">₹8,474.58</b></div><div class="kv"><span>CGST and SGST</span><b class="tn">₹1,525.42</b></div><div class="kv"><span>Total</span><b class="tn" style="font-size:19px">₹10,000</b></div><small class="sm" style="padding-top:4px">${ST[i][2]}</small>`};inv(2);
+$('#stp').onclick=e=>{const b=e.target.closest('button');if(b)inv(+b.dataset.i)};
+$('#ret').innerHTML=`<div class="find" style="background:#f4f5f8;border:0;color:var(--ink)">${I('search')}45W charger</div>${[['12 Oct','10 pieces'],['4 Nov','6 pieces'],['1 Dec','10 pieces']].map((r,i)=>`<label class="li" style="cursor:pointer"><input type="radio" name="r" id="rt${i}" ${i?'':'checked'} style="width:19px;height:19px;accent-color:#1668e8;margin:0"><div>Invoice of ${r[0]}<small>${r[1]}</small></div>${i?'':'<span class="chip bl">Oldest</span>'}</label>`).join('')}`;
+const cr=$('#cr'),slab=v=>v>=200000?3000:v>=150000?2500:v>=100000?2000:0;
+const inc=()=>{const v=+cr.value;$('#cf').textContent=inr(v);$('#ci').style.width=v/2500+'%';cr.style.setProperty('--p',v/2500+'%');$$('.slab b').forEach((b,i)=>b.classList.toggle('ok',v>=[100000,150000,200000][i]));$('#cs').textContent=inr(12000)+' + '+inr(slab(v))};cr.oninput=inc;inc();
+$('#gst').innerHTML=`<div class="sp" style="margin-bottom:6px"><b style="font-weight:600;font-size:16px">November</b><span class="chip gr">${I('check')}Ready to file</span></div>`+[['file-json','GSTR-1 file','JSON, for the GST portal'],['file-spreadsheet','Monthly sheet','Excel, sales and purchases'],['file-text','Invoices and credit notes','One PDF for each shop']].map(r=>`<div class="li"><span class="chip bl" style="padding:9px">${I(r[0])}</span><div><b>${r[1]}</b><small>${r[2]}</small></div>${I('download')}</div>`).join('');
+$('#out').innerHTML=[['Station Road','14 shops',182400,74],['Bus Stand','11 shops',96750,41],['Market Yard','9 shops',54300,23]].map(r=>`<div style="padding:9px 0"><div class="sp"><div><b style="font-weight:600">${r[0]}</b><small class="sm">${r[1]}</small></div><b class="tn" style="font-weight:600">${inr(r[2])}</b></div><div class="prog"><i style="width:${r[3]}%"></i></div></div>`).join('')+`<div class="kv" style="margin-top:8px;padding-top:13px"><span>Still with salesmen</span><b class="tn">₹21,500</b></div>`;
+$('#quo').innerHTML=[['Supplier A','¥ 19.30, 25 days','₹241.25',1],['Supplier B','$ 2.95, 18 days','₹249.28'],['Supplier C','₹ 256, 9 days','₹256.00']].map(r=>`<div class="li"><div><b>${r[0]}</b><small class="tn">${r[1]}</small></div>${r[3]?'<span class="chip gr">Lowest</span>':''}<b class="tn">${r[2]}</b></div>`).join('')+'<small class="sm" style="padding-top:8px">At ₹12.50 a yuan and ₹84.50 a dollar</small>';
+$('#appr').onclick=e=>{const b=e.currentTarget,on=b.classList.toggle('gr');b.classList.toggle('am',!on);b.innerHTML=on?I('check')+'Approved':'Approve'};
+let hs=0;const HS=[['Your invoice','100 chargers for Apex Traders','Send invoice'],['Their purchase','Filled in, ready to receive','Receive stock'],['Their stock','100 chargers added','Start again']];
+const hand=()=>$('#hand').innerHTML=`<div class="sp"><span class="chip ${['bl','am','gr'][hs]}">${HS[hs][0]}</span><b class="tn" style="font-size:18px;font-weight:600">₹43,365</b></div><p style="padding:14px 0 16px;font-size:16px;font-weight:500">${HS[hs][1]}</p><button class="btn b3" style="width:100%">${HS[hs][2]}${I('arrow-right')}</button>`;HS[0][1]='100 chargers for your distributor';hand();$('#hand').onclick=e=>{if(e.target.closest('button')){hs=(hs+1)%3;hand()}};
+$('#imei').innerHTML=`<div class="sp"><div style="display:flex;gap:14px;align-items:center"><svg viewBox="30 4 52 84" style="width:52px">${ic.phone}</svg><div><b style="font-weight:600;font-size:16px">Smartphone, 128 GB</b><small class="sm tn">IMEI 350000000000017</small></div></div><span class="chip gr">Sold</span></div><div style="height:12px"></div>${[['Came in','8 Nov, with the supplier’s bill'],['Sold','14 Dec, mobile counter'],['Customer','Name and number on the bill']].map(r=>`<div class="kv"><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')}`;
+$('#scan').innerHTML=`<div class="sp" style="margin-bottom:6px"><b style="font-weight:600;font-size:16px">Supplier bill</b><span class="chip bl">${I('sparkles')}Reading</span></div>${[['Type-C cable','50 × ₹95','₹4,750'],['45W charger','20 × ₹420','₹8,400'],['Screen glass','100 × ₹38','₹3,800'],['Total','170 pieces','₹16,950']].map(r=>`<div class="li"><div><b>${r[0]}</b><small class="tn">${r[1]}</small></div><b class="tn">${r[2]}</b></div>`).join('')}`;
+$('#rep').innerHTML=`<div class="sp" style="margin-bottom:8px"><b style="font-weight:600">Screen replacement</b><span class="chip am">In repair</span></div>${[['Estimate','₹2,400'],['Advance','₹500'],['Part from stock','1 display'],['To collect','₹1,900']].map(r=>`<div class="kv"><span>${r[0]}</span><b class="tn">${r[1]}</b></div>`).join('')}`;
+$('#cls').innerHTML=[['Mobile counter','₹38,450','Matches','gr'],['Accessories','₹16,280','Matches','gr'],['Repairs','₹4,900','₹50 short','am']].map(r=>`<div class="li"><div><b>${r[0]}</b><small class="tn">${r[1]}</small></div><span class="chip ${r[3]}">${r[2]}</span></div>`).join('')+'<div class="kv"><span>All counters</span><b class="tn">₹59,630</b></div>';
+
+/* ---------- cost builder ---------- */
+const C=[['Factory price',240,50,600,1,'#0c3f94'],['Shipping and duty',38,0,150,1,'#1668e8'],['Packaging',9.5,0,60,.5,'#2583d8'],['Packing labour',2,0,20,.5,'#0f7f98'],['Freight',4.5,0,30,.5,'#0b7a68'],['Your margin',25,0,80,1,'#0d0f14']];
+$('#sl').innerHTML=C.map((c,i)=>`<label for="c${i}"><span>${c[0]}</span><output class="tn" id="o${i}"></output><input type="range" id="c${i}" min="${c[2]}" max="${c[3]}" step="${c[4]}" value="${c[1]}" style="--c:${c[5]}"></label>`).join('');
+$('#stack').innerHTML=C.map((c,i)=>`<div id="t${i}" style="background:${c[5]}"><span>${c[0]}</span><b class="tn"></b></div>`).reverse().join('');
+const cost=()=>{const v=C.map((c,i)=>+$('#c'+i).value),s=v.slice(0,5).reduce((a,b)=>a+b),m=s*v[5]/100;v[5]=m;C.forEach((c,i)=>{const e=$('#c'+i);e.style.setProperty('--p',(e.value-c[2])/(c[3]-c[2])*100+'%');$('#o'+i).textContent=i<5?inr(v[i],2):e.value+'%';$('#t'+i).style.flexGrow=v[i]+.01;$(`#t${i} b`).textContent=inr(v[i],2)});[s,s+m,(s+m)*1.18].forEach((x,i)=>$('#r'+i).textContent=inr(x,2))};
+$('#sl').oninput=cost;cost();
+
+$$('.bento').forEach(b=>b.addEventListener('pointermove',e=>{const c=e.target.closest('.c');if(!c)return;const q=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-q.left+'px');c.style.setProperty('--y',e.clientY-q.top+'px')},{passive:true}));
+/* ---------- all features ---------- */
+const FX={Distributors:[['receipt-indian-rupee','Billing','Quotation to invoice|Own invoice series per brand|GST and non-GST brands|Short-stock warning'],['route','Field sales','Routes and shop visits|Orders at the counter|Targets and progress|Expenses with receipts'],['wallet','Money','Cash and UPI collections|Outstanding by shop and route|Statements by shop or town|Shop credit and write-offs'],['boxes','Stock','Live stock by warehouse|Dispatch and delivery proof|Purchases and supplier bills|Stock counts'],['undo-2','Returns','Return by product|Credit notes|Replacements|Damaged goods list'],['file-check','GST','Accountant login|GSTR-1 JSON and Excel|Monthly PDFs for shops'],['users','People','Selfie check-in|Leave and attendance|Salary with incentive|View-only managers'],['tv','Control','Sales command centre|Phone alerts|Office TV sales screen|Field team reminders']],
+Manufacturers:[['badge-indian-rupee','Buying','Supplier quotes compared|Orders in RMB, USD or INR|Approval before ordering|Supplier payments'],['ship','Shipments','Tracking to your warehouse|Damaged and short counts|Quality check|A batch per delivery'],['palette','Packaging','A project per product|Design versions and approval|Printer quotes and proofs'],['package','Packing','Parts taken as you pack|Labour added per unit|Shortages shown first'],['truck','Transfers','Counted by carton|Freight shared fairly|Stock on the road'],['calculator','Costing','Planned and actual cost|Margin to price|Stock at true cost'],['receipt-indian-rupee','Selling','Distributor billing|Bank, UPI, cheque and cash|Invoice becomes their purchase'],['shield-check','Control','Supply chain dashboard|Alerts for late work|Role by role access']],
+Shops:[['scan-line','Counter billing','Scan or search|Print or WhatsApp|Cash, UPI, card, credit'],['smartphone','Phones','Stock by IMEI|IMEI on every bill|Search old bills'],['boxes','Stock','Scan to add|Every brand|Low-stock warnings'],['barcode','Labels','Print codes for products without one'],['file-text','Purchases','Read bills from a photo|Supplier balances'],['wrench','Repairs','Job cards|Advance and parts|Delivery bill'],['wallet','Day closing','Cash by counter|One total for the owner'],['users','Customers','Credit and payments|WhatsApp reminders']]};
+$('#ft').innerHTML=Object.keys(FX).map((k,i)=>`<button role="tab" aria-selected="${!i}">${k}</button>`).join('');
+const fx=k=>$('#fx').innerHTML=FX[k].map(f=>`<div>${I(f[0])}<h3>${f[1]}</h3>${f[2].split('|').map(x=>`<p>${x}</p>`).join('')}</div>`).join('')+(k==='Shops'?'<p style="grid-column:1/-1"><b style="color:var(--ink)">In development.</b> This is what the first version will do.</p>':'');fx('Distributors');
+$('#ft').onclick=e=>{const b=e.target.closest('button');if(b){pick($('#ft'),'button',b,'aria-selected');fx(b.textContent)}};pill($('#ft'));
+
+/* ---------- follow one box ---------- */
+const SX=[['It’s packed at the factory','Parts leave stock, labour is added, and the box gets its true cost.','Packed','Real cost, ₹326.90 a unit','₹326.90 a unit','Factory'],
+['It goes out on the road','Cartons are counted out, and the freight is shared between them.','Sent','2 cartons, 100 chargers','On the way','Road'],
+['The distributor receives it','The factory’s invoice is already waiting as a purchase. Receive it, and the stock is in.','Received','Stock up by 100 chargers','100 in stock','Distributor'],
+['A salesman sells it','Sagar takes the order at the shop. The office bills it and sends it out.','Sold to Sai Mobile','10 chargers, bill shared','Order from Sai Mobile','Salesman'],
+['It lands on the counter','The shop scans it, takes the payment and prints the bill.','Billed at the counter','Paid by UPI','Paid by UPI','Shop']],SB=[0,.2,.42,.6,.8,1.001];
+$('#sxs').innerHTML=SX.map((s,i)=>`<div class="sx"><h2>${s[0]}</h2><p>${s[1]}</p>${i===4?`<small>${I('clock')}Shop billing is on its way</small>`:''}</div>`).join('');
+$('#way').innerHTML=SX.map(s=>`<button type="button" aria-label="${s[5]}"><span>${I('check')}${s[2]}</span><small>${s[3]}</small></button>`).join('');
+const story=$('#journey'),pin=$('#pin'),sxs=$$('.sx'),ways=$$('#way button'),tg=$('#tg');let sp=calm?.12:0,ss_=-1;
+const stepTo=p=>{const n=SB.findIndex((b,i)=>p>=b&&p<SB[i+1]);ways.forEach((w,i)=>w.style.setProperty('--w',Math.max(0,Math.min(1,(p-SB[i])/(SB[i+1]-SB[i])))*100+'%'));if(n===ss_)return;ss_=n;sxs.forEach((x,i)=>{x.classList.toggle('on',i===n);x.classList.toggle('up',i<n)});ways.forEach((x,i)=>{x.classList.toggle('ok',i<=n);x.setAttribute('aria-current',i===n)});tg.textContent=SX[n][4]};
+const target=()=>calm?sp:Math.max(0,Math.min(1,(scrollY-story.offsetTop-story.offsetParent.offsetTop)/(story.offsetHeight-pin.offsetHeight)));
+stepTo(sp);
+ways.forEach((w,i)=>w.onclick=()=>{const p=SB[i]+.13;if(calm){sp=p;stepTo(p)}else scrollTo({top:story.offsetTop+story.offsetParent.offsetTop+p*(story.offsetHeight-pin.offsetHeight),behavior:'smooth'})});
+if(!calm)addEventListener('scroll',()=>stepTo(target()),{passive:true});
+const said=$('#said');said.innerHTML=said.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');const saw=[...said.children];
+const sayUp=()=>{if(calm)return;const r=said.getBoundingClientRect(),k=(innerHeight*.82-r.top)/(r.height+innerHeight*.18);saw.forEach((w,i)=>w.style.setProperty('--k',Math.max(.0,Math.min(1,(k*1.12-i/saw.length)*9)).toFixed(2)))};addEventListener('scroll',sayUp,{passive:true});sayUp();
+const storyIO=new IntersectionObserver(e=>{if(e[0].isIntersecting){storyIO.disconnect();import('./three.module.min.js').then(world).catch(e=>console.warn('3D scene unavailable',e))}},{rootMargin:'1400px'});storyIO.observe(story);
+function world(T){
+ const cv=$('#world'),R=new T.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'});R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.25;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
+ const S=new T.Scene(),BG=new T.Color('#050a16');S.background=BG;S.fog=new T.Fog(BG,20,44);const cam=new T.PerspectiveCamera(27,1,.1,120);
+ S.add(new T.HemisphereLight('#7fa6ff','#0b1224',1.15));
+ const moon=new T.DirectionalLight('#cfe0ff',2.9);moon.castShadow=true;moon.shadow.mapSize.setScalar(innerWidth<820?1024:2048);Object.assign(moon.shadow.camera,{left:-13,right:13,top:13,bottom:-13,near:1,far:50});moon.shadow.bias=-.0006;moon.shadow.normalBias=.03;moon.shadow.radius=5;S.add(moon,moon.target);
+ const M=(c,o={})=>new T.MeshStandardMaterial({color:c,roughness:.72,metalness:0,...o}),glow=(c,k=2)=>new T.MeshStandardMaterial({color:'#000',emissive:c,emissiveIntensity:k});
+ const clay=M('#dbe4f3'),clay2=M('#a9b8d1'),ink=M('#1b2438'),deep=M('#0f1728'),blue=M('#1668e8',{roughness:.45}),kraft=M('#c8a77e'),kraft2=M('#b4926a'),white=M('#ffffff'),steel=M('#7f8da6',{roughness:.35,metalness:.5}),rub=M('#0a0d14'),warm=glow('#ffe6bd',2.4),cool=glow('#9cc6ff',2.2),leaf=M('#1f6b62'),skin=M('#b57a57');
+ const decal=w=>{const c=document.createElement('canvas');c.width=c.height=336;const x=c.getContext('2d');x.scale(4,4);x.translate(-8,-8);x.fillStyle='#fff';x.fill(new Path2D('<!--PB-->'));x.fillStyle='#a9cfff';x.fill(new Path2D('<!--PH-->'));const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return new T.Mesh(new T.PlaneGeometry(w,w),new T.MeshStandardMaterial({map:t,transparent:true,roughness:.6,emissive:'#fff',emissiveMap:t,emissiveIntensity:.35}))};
+ const cache={};
+ const geo=(w,h,d,r)=>cache[[w,h,d,r]]??=(()=>{if(!r)return new T.BoxGeometry(w,h,d);const b=Math.min(r,.12,w/3,h/3,d/3),s=new T.Shape(),x=w/2-b,y=h/2-b,q=Math.min(Math.max(r-b,.01),x*.9,y*.9);s.moveTo(-x+q,-y);s.lineTo(x-q,-y);s.quadraticCurveTo(x,-y,x,-y+q);s.lineTo(x,y-q);s.quadraticCurveTo(x,y,x-q,y);s.lineTo(-x+q,y);s.quadraticCurveTo(-x,y,-x,y-q);s.lineTo(-x,-y+q);s.quadraticCurveTo(-x,-y,-x+q,-y);const g=new T.ExtrudeGeometry(s,{depth:d-2*b,bevelEnabled:true,bevelSize:b,bevelThickness:b,bevelSegments:3,curveSegments:5});g.translate(0,0,-(d-2*b)/2);return g})();
+ const put=(p,g,m,x,y,z,sh=1)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=!!sh;o.receiveShadow=true;p.add(o);return o};
+ const box=(p,w,h,d,m,x,y,z,r=.05,sh=1)=>put(p,geo(w,h,d,r),m,x,y,z,sh);
+ const cyl=(p,r1,r2,h,m,x,y,z,n=24)=>put(p,new T.CylinderGeometry(r1,r2,h,n),m,x,y,z);
+ const G=(x=0,y=0,z=0)=>{const g=new T.Group();g.position.set(x,y,z);S.add(g);return g};
+ const text=(t,w,h,fg,bg,k=1.3)=>{const c=document.createElement('canvas');c.width=1024;c.height=1024*h/w;const x=c.getContext('2d');x.fillStyle=bg;x.fillRect(0,0,c.width,c.height);x.fillStyle=fg;x.font=`600 ${c.height*.56}px Geist,sans-serif`;x.textAlign='center';x.textBaseline='middle';x.fillText(t,512,c.height*.53);const m=new T.CanvasTexture(c);m.colorSpace=T.SRGBColorSpace;m.anisotropy=8;return new T.MeshStandardMaterial({color:'#000',emissive:'#fff',emissiveMap:m,emissiveIntensity:k})};
+ /* ground */
+ const gc=document.createElement('canvas');gc.width=gc.height=256;const gx=gc.getContext('2d');gx.fillStyle='#0e1830';gx.fillRect(0,0,256,256);gx.strokeStyle='#27427c';gx.lineWidth=3;gx.strokeRect(0,0,256,256);const gt=new T.CanvasTexture(gc);gt.wrapS=gt.wrapT=T.RepeatWrapping;gt.repeat.set(90,60);gt.anisotropy=16;gt.colorSpace=T.SRGBColorSpace;
+ const gr=new T.Mesh(new T.PlaneGeometry(135,90),new T.MeshStandardMaterial({map:gt,roughness:.95}));gr.rotation.x=-Math.PI/2;gr.position.set(17,0,0);gr.receiveShadow=true;S.add(gr);
+ const st=G();box(st,80,.04,2.5,M('#0a1020',{roughness:.9}),17,.02,2.3,0,0);for(let i=-8;i<30;i++)box(st,.8,.01,.07,M('#6f86b5'),i*1.7,.047,2.3,0,0);
+ box(st,80,.09,.16,clay2,17,.045,.95,.03,0);box(st,80,.09,.16,clay2,17,.045,3.65,.03,0);
+ const L=2.3;
+ const trailG=new T.PlaneGeometry(1,.16);trailG.translate(.5,0,0);const trail=new T.Mesh(trailG,new T.MeshBasicMaterial({color:'#4c93ff',transparent:true,opacity:.95,fog:true}));trail.rotation.x=-Math.PI/2;trail.position.set(-1,.06,L);S.add(trail);
+ /* factory */
+ const fa=G(-3.6,0,0);box(fa,5.4,3,5.4,clay,0,1.5,0,.12);box(fa,5.6,.28,5.6,clay2,0,3.02,0,.08);
+ const tri=new T.Shape();tri.moveTo(-.9,0);tri.lineTo(.9,0);tri.lineTo(.9,1.15);const sg=new T.ExtrudeGeometry(tri,{depth:5.1,bevelEnabled:false});sg.translate(0,0,-2.55);for(let i=0;i<3;i++){put(fa,sg,clay,-1.82+i*1.82,3.15,0);const g=box(fa,1.95,.05,4.6,cool,-1.86+i*1.82,3.75,0,0,0);g.rotation.z=.568;g.position.y=3.76}
+ for(const x of[-1.6,-.6]){cyl(fa,.26,.34,2.6,clay2,x-.6,4.6,-1.9);cyl(fa,.28,.28,.22,blue,x-.6,5.6,-1.9)}
+ for(let i=0;i<4;i++)box(fa,.85,.9,.06,warm,-1.95+i*1.12,1.75,2.71,.04,0);box(fa,3.2,.62,.1,text('Factory',3.2,.62,'#fff','#1668e8'),-.3,2.58,2.74,0,0);
+ box(fa,.1,1.7,1.9,deep,2.69,.9,1.55,0,0);box(fa,.12,.14,2.1,cool,2.72,1.85,1.55,0,0);
+ const smoke=[...Array(8)].map((_,i)=>{const s=new T.Mesh(new T.SphereGeometry(.34,14,12),new T.MeshStandardMaterial({color:'#c6d6f2',transparent:true,opacity:.3,roughness:1}));S.add(s);s.userData.i=i;return s});
+ /* conveyor, turned so it runs into the lane */
+ const CY=.92,cz=1.55;const co=G(0,0,0);box(co,5.4,.16,1.15,ink,1.75,CY-.1,cz,.04);for(const x of[-.5,1.4,3.9])for(const z of[-.45,.45])box(co,.12,.8,.12,steel,x,.4,cz+z,0);const rol=[...Array(18)].map((_,i)=>{const r=cyl(co,.085,.085,.98,steel,-.75+i*.3,CY,cz,12);r.rotation.x=Math.PI/2;return r});box(co,5.4,.12,.07,blue,1.75,CY+.06,cz-.58,.02);box(co,5.4,.12,.07,blue,1.75,CY+.06,cz+.58,.02);
+ const person=(x,z,c,ry=0,helm)=>{const p=G(x,0,z);put(p,new T.CapsuleGeometry(.2,.5,6,14),c,0,.98,0);box(p,.15,.62,.17,ink,-.11,.32,0,.05);box(p,.15,.62,.17,ink,.11,.32,0,.05);put(p,new T.SphereGeometry(.17,20,16),skin,0,1.58,0);const h=put(p,new T.SphereGeometry(.19,20,12,0,6.3,0,1.6),helm||rub,0,1.61,0);h.rotation.x=-.15;const a=put(p,new T.CapsuleGeometry(.065,.42,4,10),c,.22,1.05,.16);a.rotation.x=-1.1;const b=put(p,new T.CapsuleGeometry(.065,.42,4,10),c,-.22,1.05,.16);b.rotation.x=-1.1;p.rotation.y=ry;return p};
+ const ppl=[person(1.2,.35,blue,0,white),person(3,.35,white,.2,blue)];
+ /* cartons */
+ const carton=(p,s,m=kraft)=>{const g=new T.Group();box(g,s,s*.78,s,m,0,0,0,.03);box(g,s*.16,s*.79,s*1.006,m===blue?white:kraft2,0,0,0,0,0);p.add(g);return g};
+ const hero=new T.Group();S.add(hero);const hb=M('#2a7bff',{roughness:.38,emissive:'#1257d6',emissiveIntensity:.55});box(hero,.9,.7,.9,hb,0,0,0,.05);box(hero,.15,.71,.906,white,0,0,0,0,0);const d1=decal(.26);d1.position.set(.265,.02,.458);hero.add(d1);
+ const hl=new T.PointLight('#5b9bff',9,5,2);hl.position.set(0,.9,.8);hero.add(hl);
+ const mates=[carton(S,.82),carton(S,.82)];
+ /* truck */
+ const tr=G(6.4,0,L);const wheel=(p,x,z,r=.36)=>{const w=new T.Group();const c=cyl(w,r,r,.26,rub,0,0,0,28);c.rotation.x=Math.PI/2;const h=cyl(w,r*.5,r*.5,.28,clay2,0,0,0,18);h.rotation.x=Math.PI/2;box(w,r*.75,.07,.29,ink,0,0,0,0,0);w.position.set(x,r,z);p.add(w);return w};
+ box(tr,4.5,.18,1.5,ink,0,.68,0,.05);box(tr,2.95,.12,1.6,steel,-.75,.83,0,.03);for(const z of[-.77,.77])box(tr,2.95,.42,.07,blue,-.75,1.06,z,.03);const d2=decal(.32);d2.position.set(-.75,1.06,.812);tr.add(d2);box(tr,.08,.9,1.6,clay2,.72,1.3,0,.03);
+ box(tr,1.28,1.5,1.56,white,1.55,1.5,0,.24);box(tr,.62,.68,1.42,white,2.1,1.05,0,.14);const gl1=M('#0c1a33',{roughness:.1,metalness:.3});const ws=box(tr,.06,.62,1.3,gl1,2.2,1.76,0,.03);ws.rotation.z=.12;for(const z of[-.785,.785])box(tr,.72,.52,.03,gl1,1.68,1.78,z,.05,0);
+ for(const z of[-.5,.5])box(tr,.05,.17,.3,glow('#fff',4),2.43,.98,z,.02,0);const tw=[wheel(tr,-1.5,.68),wheel(tr,-1.5,-.68),wheel(tr,1.55,.68),wheel(tr,1.55,-.68)];
+ const beam=(p,x,y)=>{const c=new T.Mesh(new T.ConeGeometry(.85,3.4,28,1,true),new T.MeshBasicMaterial({color:'#cfe2ff',transparent:true,opacity:.1,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide}));c.rotation.z=Math.PI/2-.12;c.position.set(x,y,0);p.add(c);return c};beam(tr,4,.75);
+ [[-.1,1.27,-.36],[-.1,1.27,.4],[-.1,1.91,.05]].forEach(a=>{const c=carton(tr,.76);c.position.set(...a)});
+ /* warehouse */
+ const wa=G(19.4,0,-2.2),ww=8.2;box(wa,ww,.12,5.4,clay2,0,.06,0,.03);box(wa,ww,4,.16,clay,0,2,-2.65,.05);for(const x of[-1,1])box(wa,.16,4,5.4,clay,x*ww/2,2,0,.05);const roof=box(wa,ww+.4,.2,2.6,clay,0,4.1,-1.5,.06);box(wa,ww+.4,.8,.16,clay,0,3.7,2.72,.05);box(wa,5.6,.62,.05,text('Distributor',5.6,.62,'#fff','#1668e8'),0,3.7,2.84,0,0);for(const x of[-ww/2,ww/2])box(wa,.2,3.4,.2,ink,x,1.7,2.7,.03);
+ for(let i=0;i<3;i++)box(wa,2,.05,.12,cool,-2.6+i*2.6,3.85,-.1,0,0);const wl=new T.PointLight('#dce9ff',42,11,1.8);wl.position.set(19.4,3.5,-1.4);S.add(wl);
+ let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;for(const rx of[-2.6,0,2.6]){for(const y of[.75,1.75,2.75]){box(wa,2.1,.08,1.1,blue,rx,y-.36,-1.85,.02);if(1)for(let k=0;k<3;k++){if(rx===0&&y===.75&&k===1)continue;const s=.5+rnd()*.13,c=carton(wa,s,rnd()>.75?clay2:kraft);c.position.set(rx-.68+k*.68,y-.32+s*.39,-1.8);c.rotation.y=(rnd()-.5)*.2}}for(const x of[-1.05,1.05])box(wa,.08,3.2,.08,ink,rx+x,1.6,-1.35,0)}
+ ppl.push(person(17.6,-.9,white,.5,rub),person(21.4,-1.2,blue,-.7,rub));const pal=G(22.4,0,-.4);box(pal,1.1,.12,1,kraft2,0,.2,0,0);[[-.26,.5],[.28,.5],[0,.96]].forEach(a=>{const c=carton(pal,.52);c.position.set(a[0],a[1],0)});
+ /* scooter */
+ const sc=G(25.2,0,L);box(sc,1.15,.2,.4,blue,0,.4,0,.08);box(sc,.62,.4,.42,blue,-.42,.66,0,.14);box(sc,.62,.12,.36,rub,-.32,.92,0,.05);const fr=box(sc,.14,.85,.42,blue,.58,.72,0,.06);fr.rotation.z=.25;const hb2=cyl(sc,.03,.03,.72,steel,.5,1.2,0,10);hb2.rotation.x=Math.PI/2;box(sc,.06,.16,.2,glow('#fff',4),.66,1.05,0,.02,0);const sw=[wheel(sc,-.55,0,.27),wheel(sc,.72,0,.27)];sw.forEach(w=>w.scale.z=.6);box(sc,.6,.06,.5,steel,-.82,.98,0,.02);beam(sc,2.3,.7).scale.setScalar(.7);
+ const rid=new T.Group();sc.add(rid);const to=put(rid,new T.CapsuleGeometry(.19,.44,6,14),white,-.14,1.32,0);to.rotation.z=-.14;put(rid,new T.SphereGeometry(.21,22,18),blue,-.05,1.86,0);box(rid,.1,.13,.27,gl1,.12,1.85,0,.03,0);for(const z of[-.2,.2]){const a=put(rid,new T.CapsuleGeometry(.06,.46,4,10),white,.17,1.33,z);a.rotation.z=1.15;const l=put(rid,new T.CapsuleGeometry(.08,.36,4,10),ink,.08,.9,z*.8);l.rotation.z=1.2;const k=put(rid,new T.CapsuleGeometry(.07,.32,4,10),ink,.28,.66,z*.8);k.rotation.z=-.15}
+ /* shop */
+ const sx=36,sh=G(sx,0,-1.5),sw2=5;box(sh,sw2,.12,3.8,clay2,0,.06,0,.03);box(sh,sw2,3.3,.16,clay,0,1.65,-1.85,.05);for(const x of[-1,1])box(sh,.16,3.3,3.8,clay,x*sw2/2,1.65,0,.05);box(sh,sw2+.3,.2,3.2,clay,0,3.4,-.3,.06);box(sh,sw2+.3,.78,.16,clay,0,3.15,1.9,.05);box(sh,3.7,.58,.05,text('Sai Mobile',3.7,.58,'#0d0f14','#fff',1.1),0,3.18,2,0,0);
+ const aw=new T.Group();aw.position.set(0,2.74,2.2);aw.rotation.x=.42;sh.add(aw);for(let i=0;i<10;i++)box(aw,.52,.06,.8,i%2?white:blue,-2.34+i*.52,0,0,.02);
+ box(sh,3.1,.86,.7,blue,.2,.55,1.45,.06);box(sh,3.3,.09,.86,white,.2,1.02,1.45,.03);const cl=['#1668e8','#dbe4f3','#79c9b0','#8fb9ff','#1b2438'].map(c=>M(c));for(const y of[1.2,1.85,2.5]){box(sh,4.4,.06,.5,clay2,0,y-.24,-1.5,.02);for(let k=0;k<11;k++){const h=.26+rnd()*.16;box(sh,.26,h,.2,cl[Math.floor(rnd()*5)],-1.95+k*.39,y-.2+h/2,-1.45,.02)}}
+ box(sh,.42,.5,.3,ink,1.25,1.3,1.35,.05);const pos=box(sh,.5,.36,.04,cool,1.25,1.62,1.48,.02,0);pos.rotation.x=-.3;const wl2=new T.PointLight('#fff0d8',46,10,1.8);wl2.position.set(sx,2.8,-.7);S.add(wl2);
+ const keep=person(sx+.35,-.95,white,0,rub),cust=person(sx-1.1,1.45,M('#79c9b0'),Math.PI*.95,rub);ppl.push(keep,cust);box(sh,.8,.05,.05,steel,0,0,0,0,0).visible=false;
+ /* town */
+ const lamp=x=>{const g=G(x,0,.45);cyl(g,.05,.07,3.3,ink,0,1.65,0,10);box(g,.12,.06,.8,ink,0,3.3,.3,.02);box(g,.16,.05,.4,warm,0,3.25,.55,.02,0);const c=new T.Mesh(new T.ConeGeometry(1.15,3.2,28,1,true),new T.MeshBasicMaterial({color:'#ffeac8',transparent:true,opacity:.055,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide}));c.position.set(0,1.65,.55);g.add(c)};[8.6,13.2,28,32.2,41].forEach(lamp);
+ const tree=(x,z,s)=>{const g=G(x,0,z);cyl(g,.07*s,.1*s,.7*s,kraft2,0,.35*s,0,8);put(g,new T.IcosahedronGeometry(.62*s,2),leaf,0,1.15*s,0);put(g,new T.IcosahedronGeometry(.44*s,2),leaf,.25*s,1.65*s,.05)};[[5.5,-1.4,1],[7.4,-3,1.3],[10.6,-1.2,1.1],[12.4,-3.2,1.4],[26.2,-1.3,1.2],[29,-2.6,1.4],[31.4,-1.2,1],[40.4,-1.5,1.2],[-8,2,1.2],[9.6,7.4,1]].forEach(a=>tree(...a));
+ for(let i=0;i<30;i++){const w=2+rnd()*2.2,h=2+rnd()*4.2,x=-12+i*2.05,z=-8.5-rnd()*6,b=box(S,w,h,2.4,rnd()>.5?ink:deep,x,h/2,z,.06);for(let y=.7;y<h-.4;y+=.72)for(let k=-1;k<2;k++)if(rnd()>.45)box(S,.3,.3,.03,rnd()>.3?warm:cool,x+k*w*.28,y,z+1.21,0,0)}
+ [...S.children].forEach(o=>o.traverse?.(m=>{if(m.isMesh&&!m.material.transparent)m.material.fog=true}));
+ /* the journey */
+ const cl01=(a,b,p)=>Math.max(0,Math.min(1,(p-a)/(b-a))),ez=x=>x*x*(3-2*x),V=(x,y,z)=>new T.Vector3(x,y,z);
+ const hop=(a,b,k,h=1.5)=>{k=ez(k);const v=a.clone().lerp(b,k);v.y+=Math.sin(k*Math.PI)*h;return v};
+ const truckX=p=>6.4+(13.1-6.4)*ez(cl01(.255,.42,p))+ez(cl01(.5,.62,p))*0,scX=p=>25.2+(33.1-25.2)*ez(cl01(.665,.82,p));
+ const rack=V(19.4,.68,-3.75),onTruck=p=>V(truckX(p)-1.35,1.24,L),onSc=p=>V(scX(p)-.82,1.27,L),cnt=V(36-.3,1.3,-.02);
+ const boxAt=p=>{let v,s=1;if(p<.205)v=V(-1+4.9*ez(cl01(0,.2,p)),CY+.44,cz);else if(p<.255)v=hop(V(3.9,CY+.44,cz),onTruck(p),cl01(.205,.255,p),1.1);else if(p<.44)v=onTruck(p);else if(p<.51){v=hop(onTruck(p),rack,cl01(.44,.51,p),1.7);s=1-.34*cl01(.44,.51,p)}else if(p<.6){v=rack.clone();s=.66}else if(p<.665){v=hop(rack,onSc(p),cl01(.6,.665,p),1.5);s=.66}else if(p<.84){v=onSc(p);s=.66}else if(p<.9){v=hop(onSc(p),cnt,cl01(.84,.9,p),1.3);s=.66-.04*cl01(.84,.9,p)}else{v=cnt.clone();s=.62}return[v,s]};
+ const foc=V(0,1,0),look=V(0,1,0);let W=1,H=1,port=false,first=true;
+ const size=()=>{W=cv.clientWidth;H=cv.clientHeight;port=W<820;R.setPixelRatio(Math.min(devicePixelRatio||1,port?1.6:1.75));R.setSize(W,H,false);cam.aspect=W/H;if(port)cam.setViewOffset(W,H,0,-H*.1,W,H);else cam.setViewOffset(W,H,-W*.13,-H*.01,W,H);cam.updateProjectionMatrix();first=true};size();const wRO=new ResizeObserver(size);wRO.observe(cv);
+ let on=false;const wIO=new IntersectionObserver(e=>on=e[0].isIntersecting);wIO.observe(cv);let cp=target(),pt=0;
+ const near=p=>{const c=[.1,.52,.94];return Math.max(...c.map(x=>Math.exp(-(((p-x)/.09)**2))))};
+ const step=(t,force)=>{if(!on&&!force)return;const dt=Math.min(.05,(t-pt)/1000);pt=t;const goal=target();cp=calm||first?goal:cp+(goal-cp)*(1-Math.exp(-dt*7));const p=cp,time=calm?0:t/1000;
+  const[v,s]=boxAt(p);hero.position.copy(v);hero.scale.setScalar(s);
+  tr.position.x=truckX(p);tw.forEach(w=>w.rotation.z=-tr.position.x/.36);tr.position.y=p>.26&&p<.41?Math.sin(time*22)*.012:0;sc.position.x=scX(p);sw.forEach(w=>w.rotation.z=-sc.position.x/.27);
+  mates.forEach((m,i)=>{const x=Math.min(3.2-i*1.25,-1-(i+1)*1.35+4.9*ez(cl01(0,.2,p)));m.position.set(x,CY+.41,cz);m.visible=x>-1.1});rol.forEach(r=>r.rotation.y=p<.2?-p*60:-12);
+  const tx=Math.max(.1,v.x+1);trail.scale.x=tx;ppl.forEach((q,i)=>q.position.y=Math.abs(Math.sin(time*1.6+i*1.7))*.035);
+  smoke.forEach(q=>{const k=((time*.16+q.userData.i/8)%1);q.position.set((q.userData.i%2?-4.8:-5.8)-k*1.1,5.8+k*2.4,-1.9);q.scale.setScalar(.5+k*1.7);q.material.opacity=.3*(1-k)*Math.min(1,k*6)});
+  foc.set(v.x+(port?0:.3),1.25,-.2);if(first){look.copy(foc);first=false}else look.lerp(foc,1-Math.exp(-dt*5));const n=near(p),d=(port?25:19.5)-n*(port?3.5:4),a=.36+Math.sin(p*5)*.12;cam.position.set(look.x+Math.sin(a)*d*.86,look.y+d*.47,look.z+Math.cos(a)*d*.86);cam.lookAt(look);
+  moon.position.set(look.x-7,15,9);moon.target.position.set(look.x,0,-1);
+  R.render(S,cam);const q=v.clone();q.y+=.52*s+.12;q.project(cam);const vis=q.x>-1&&q.x<1;tg.style.opacity=vis?1:0;tg.style.transform=`translate(${((q.x+1)/2*W).toFixed(1)}px,${((1-q.y)/2*H).toFixed(1)}px) translate(-50%,-100%)`};
+ cv.classList.add('go');const loop=t=>{step(t);requestAnimationFrame(loop)};requestAnimationFrame(loop);window.__draw=()=>{first=true;step(performance.now(),1)};
+}
+
+/* ---------- access form ---------- */
+$('#lead').onsubmit=async e=>{e.preventDefault();const s=$('#fs');if(!LEADS_ENDPOINT){s.textContent='This form isn’t connected yet, so nothing was sent.';return}
+ s.textContent='Sending your request…';try{const r=await fetch(LEADS_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(e.target)))});if(!r.ok)throw 0;e.target.reset();s.textContent='Request received. We’ll call you.'}catch{s.textContent='That didn’t go through. Check your connection and press Request access again.'}};
+
+/* ---------- the horizon ---------- */
+const FS=`#version 300 es
+precision highp float;uniform vec2 r;uniform float t,pk,s,k,mx;out vec4 o;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float fb(vec2 p){return n(p)*.5+n(p*2.1+7.)*.27+n(p*4.3+3.)*.15+n(p*8.7)*.08;}
+float city(vec2 u,float k){vec2 g=u*k,i=floor(g),f=fract(g)-.5;float a=h(i+k),land=smoothstep(.47,.66,fb(i/k*3.2+4.));vec2 j=(vec2(h(i+3.1),h(i+8.7))-.5)*.6;float d=length(f-j);float tw=.75+.25*sin(t*1.5+a*40.);return smoothstep(.30*a,0.,d)*step(.45,a)*land*tw*a;}
+float way(vec2 u,vec2 a,vec2 b,float o){vec2 d=b-a,q=u-a;float h=clamp(dot(q,d)/dot(d,d),0.,1.);float l=length(q-d*h-vec2(0.,.0)+vec2(d.y,-d.x)*.18*sin(h*3.14159)),w=fract(t*.16+o),z=h-w;return exp(-l*l*160000.)*(.10+1.6*exp(-z*z*260.)+smoothstep(-.4,0.,z)*step(z,0.)*.5);}
+void main(){vec2 f=vec2(gl_FragCoord.x-r.x*.5,pk-(r.y-gl_FragCoord.y))/s;float R=2.1;vec2 c=vec2(0,-R);float q=length(f-c),d=q-R;float sx=f.x-mx,sun=exp(-sx*sx*mix(5.,2.1,k))*k,wide=exp(-sx*sx*mix(1.6,.55,k))*mix(.12,1.,k);vec3 col=vec3(0);
+vec3 B=vec3(.07,.33,1.),K=vec3(.35,.72,1.);
+if(d>0.){col+=B*exp(-d*3.4)*.36*sun+B*exp(-d*11.)*.62*wide+K*exp(-d*34.)*.85*wide+vec3(1)*exp(-d*120.)*(.25+1.1*sun);
+vec2 g=gl_FragCoord.xy/3.4,i=floor(g);float a=fract(sin(dot(i,vec2(12.9898,78.233)))*43758.5453);float st=step(.9984,a)*smoothstep(.5,.0,length(fract(g)-.5))*(.3+.7*fract(a*7919.))*(.7+.3*sin(t+a*900.));col+=st*smoothstep(.02,.5,d);}
+else{vec2 e=(f-c)/R;float z=sqrt(max(0.,1.-dot(e,e)));vec3 N=vec3(e,z);vec2 u=vec2(asin(clamp(N.x,-1.,1.)),atan(N.y,N.z)+t*.006);
+float land=smoothstep(.42,.7,fb(u*3.2+4.));col=vec3(.006,.013,.032)+vec3(.012,.03,.07)*land;
+float L=city(u,34.)*1.1+city(u+3.,78.)*.9+city(u+9.,150.)*.55;col+=vec3(1.,.9,.74)*L*smoothstep(.02,.4,z)*(.55+.45*wide)+vec3(.25,.5,1.)*smoothstep(.45,.8,fb(u*9.))*land*.05;
+vec2 p=vec2(u.x,u.y-t*.006);float W=way(p,vec2(-.34,1.02),vec2(-.08,1.2),0.)+way(p,vec2(-.08,1.2),vec2(.2,1.08),.35)+way(p,vec2(.2,1.08),vec2(.42,1.24),.7)+way(p,vec2(-.52,1.18),vec2(-.34,1.02),.55)+way(p,vec2(.06,.92),vec2(.2,1.08),.15)+way(p,vec2(-.2,.84),vec2(-.34,1.02),.8);col+=vec3(.45,.75,1.)*W*1.5*k;
+col+=B*exp(d*7.)*.42*wide+K*exp(d*30.)*.6*wide+vec3(1)*exp(d*150.)*sun;}
+float x=smoothstep(r.y,r.y*.72,r.y-gl_FragCoord.y);col*=mix(.0,1.,x);col=1.-exp(-col*1.35);col+=(h(gl_FragCoord.xy+t)-.5)/200.;o=vec4(col,1.);}`;
+function horizon(cv,peak,rise){let mx=0,gm=0;addEventListener('pointermove',e=>{if(e.pointerType==='mouse')gm=(e.clientX/innerWidth-.5)*.5},{passive:true});const t0=performance.now();const gl=cv.getContext('webgl2',{alpha:false,antialias:false});if(!gl){cv.style.background='radial-gradient(120% 60% at 50% 100%,#0a2f7a,#000 60%)';return}
+ const p=gl.createProgram();[[gl.VERTEX_SHADER,'#version 300 es\nin vec2 a;void main(){gl_Position=vec4(a,0,1);}'],[gl.FRAGMENT_SHADER,FS]].forEach(([k,s])=>{const h=gl.createShader(k);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(h));gl.attachShader(p,h)});gl.linkProgram(p);gl.useProgram(p);
+ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const l=gl.getAttribLocation(p,'a');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+ const u=['r','t','pk','s','k','mx'].map(x=>gl.getUniformLocation(p,x));let vis=true,last=0;
+ const size=()=>{const k=Math.min(devicePixelRatio||1,1.5,Math.sqrt(2.6e6/(cv.clientWidth*cv.clientHeight||1)));cv.width=cv.clientWidth*k;cv.height=cv.clientHeight*k;gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(u[0],cv.width,cv.height);gl.uniform1f(u[2],peak()*k);gl.uniform1f(u[3],Math.max(cv.clientWidth*.5,430)*k);last=0;paint(performance.now(),1)};
+ const paint=(t)=>{mx+=(gm-mx)*.05;gl.uniform1f(u[1],calm?20:20+t/1000);gl.uniform1f(u[4],calm?1:rise(t-t0));gl.uniform1f(u[5],calm?0:mx);gl.drawArrays(gl.TRIANGLES,0,3)};
+ const ro=new ResizeObserver(size);ro.observe(cv);const io=new IntersectionObserver(e=>vis=e[0].isIntersecting);io.observe(cv);
+ if(!calm){const loop=t=>{requestAnimationFrame(loop);if(vis&&t-last>31){last=t;paint(t)}};requestAnimationFrame(loop)}}
+const sm=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)};horizon($('#sky'),()=>$('.tabs').offsetTop-28,t=>sm((t-250)/2600));horizon($('#sky2'),()=>$('.end').offsetHeight-Math.min(300,innerWidth*.24),()=>{const e=$('.end');return .05+.95*sm((scrollY+innerHeight-e.offsetTop-e.offsetHeight*.35)/(e.offsetHeight*.55))});
+}
+</script>
+<!--HOT-->
+</body>
+</html>
